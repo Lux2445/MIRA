@@ -1,0 +1,8 @@
+{
+  "model": "slovo-510-wide-auxiliary-refit-20261110",
+  "cpu128Accuracy": 0.6457314779992478,
+  "cpu256Accuracy": 0.6457314779992478,
+  "changedSamples": 0,
+  "maxLogitDifference": 0.0,
+  "changedIds": []
+}

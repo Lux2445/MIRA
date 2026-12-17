@@ -1,0 +1,32 @@
+{
+  "members": [
+    "slovo-510-wide-refit-20261110",
+    "slovo-510-wide-regularized-refit-20261110"
+  ],
+  "weights": [
+    0.25,
+    0.75
+  ],
+  "mirrorWeight": 0,
+  "selection": "validation words >=80%, then mean accuracy, then cross entropy; no test predictions accessed",
+  "validation": {
+    "weights": [
+      0.0,
+      0.25,
+      0.0,
+      0.75
+    ],
+    "mirrorWeight": 0,
+    "accuracy": 0.6994446259392355,
+    "wordsAtLeast80": 270,
+    "loss": 1.3660221099853516
+  },
+  "test": {
+    "accuracy": 0.7092892064685972,
+    "wordsAtLeast80": 300,
+    "minimumWordAccuracy": 0.0,
+    "samples": 2659,
+    "classes": 510
+  },
+  "caveat": "Previously reused test; not new independent acceptance or live camera accuracy."
+}

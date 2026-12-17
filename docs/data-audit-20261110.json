@@ -1,0 +1,34 @@
+{
+  "classes": 510,
+  "splits": [
+    {
+      "split": "train",
+      "samples": 4453,
+      "performers": 10,
+      "minimumClassSamples": 7,
+      "maximumClassSamples": 11,
+      "missingClasses": [],
+      "finite": true
+    },
+    {
+      "split": "validation",
+      "samples": 3061,
+      "performers": 4,
+      "minimumClassSamples": 2,
+      "maximumClassSamples": 8,
+      "missingClasses": [],
+      "finite": true
+    },
+    {
+      "split": "test",
+      "samples": 2659,
+      "performers": 148,
+      "minimumClassSamples": 4,
+      "maximumClassSamples": 11,
+      "missingClasses": [],
+      "finite": true
+    }
+  ],
+  "duplicateIds": 0,
+  "signerDisjoint": true
+}

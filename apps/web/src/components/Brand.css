@@ -1,0 +1,81 @@
+.mira-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: #f3f3f5;
+}
+.mira-brand svg {
+  width: 42px;
+  height: 36px;
+}
+.mira-brand > span {
+  font-size: 36px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -2px;
+}
+.mira-left,
+.mira-right {
+  stroke: #858cff;
+  stroke-width: 16;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mira-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: #0b0d12;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+.mira-intro svg {
+  width: 112px;
+  overflow: visible;
+}
+.mira-intro .mira-left {
+  animation: mira-left-in 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.mira-intro .mira-right {
+  animation: mira-right-in 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.mira-intro > span {
+  color: #f3f3f5;
+  font-size: 46px;
+  font-weight: 700;
+  letter-spacing: -2px;
+  animation: mira-word-in 0.45s 0.7s both;
+}
+@keyframes mira-left-in {
+  from {
+    transform: translateX(-45px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes mira-right-in {
+  from {
+    transform: translateX(45px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+@keyframes mira-word-in {
+  from {
+    transform: translateY(15px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

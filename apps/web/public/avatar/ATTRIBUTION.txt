@@ -1,0 +1,9 @@
+Human by doctortex
+Source: https://sketchfab.com/3d-models/human-5913acb8485d4ef09d0770d8d7d831ba
+Author: https://sketchfab.com/doctortex
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Original model supplied by the user as human.glb. Geometry and textures are unchanged.
+MIRA applies custom runtime skeletal motion from Slovo landmark clips.
+Motion retargeting is experimental and is not a validated Russian Sign Language translation.

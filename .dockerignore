@@ -1,0 +1,16 @@
+**/node_modules
+**/.venv
+**/__pycache__
+.runtime
+.env
+datasets
+models
+**/dist
+test-results
+.git
+output
+tmp
+ethics_film
+mobile
+human.glb
+.env.*

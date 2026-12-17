@@ -1,0 +1,19 @@
+# Validated CPU inference/training dependencies; see docs/AUDIT-2026-12-16.md.
+numpy==1.26.4
+fastapi==0.168.1
+uvicorn==0.34.3
+torch==2.13.0
+scikit-learn==1.6.1
+requests==2.33.0
+ijson==3.3.0
+httpx==0.28.1
+mediapipe==0.10.35
+opencv-contrib-python==4.11.0.86
+pytest==9.0.3
+transformers==5.10.4
+sentencepiece==0.2.1
+filelock>=4.3.0
+certifi>=2026.10.18
+pillow>=13.0.0
+protobuf>=5.29.6
+setuptools>=84.1.0

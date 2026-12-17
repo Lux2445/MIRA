@@ -1,0 +1,184 @@
+[
+  {
+    "expected": "любить",
+    "frames": 22,
+    "trackingMs": 126.47727272795005,
+    "words": [
+      "любить"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "любить",
+        "candidate": "любить",
+        "confidence": 0.9545134902000427,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 8.996999997179955,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "любить",
+        "candidate": "любить",
+        "confidence": 0.9882809519767761,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 10.329400000046007,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "любить",
+        "candidate": "любить",
+        "confidence": 0.9772723913192749,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 9.71420000132639,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "любить",
+        "candidate": "любить",
+        "confidence": 0.9588465690612793,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 10.978400008752942,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "любить",
+        "candidate": "любить",
+        "confidence": 0.8852750658988953,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 12.467900000046939,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "любить",
+        "candidate": "любить",
+        "confidence": 0.878322958946228,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 12.262799995369278,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "любить",
+        "confidence": 0.46978405117988586,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 13.523600006010383,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "довольный",
+        "confidence": 0.2388743758201599,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 16.260699994745664,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "ты",
+    "frames": 15,
+    "trackingMs": 129.3933333347241,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "тебе",
+        "confidence": 0.3882215917110443,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 8.195800008252263,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "ты",
+        "confidence": 0.2351122349500656,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 7.632799999555573,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "ты",
+        "confidence": 0.31941232085227966,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 7.917599999927916,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "ты",
+        "confidence": 0.38165220618247986,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 8.45909999043215,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "я",
+    "frames": 16,
+    "trackingMs": 129.16875000018626,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "я",
+        "confidence": 0.678622305393219,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 7.399600013741292,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "я",
+        "candidate": "я",
+        "confidence": 0.8073210120201111,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 8.277899993117899,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "я",
+        "confidence": 0.7067320942878723,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 8.190499996999279,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "я",
+        "confidence": 0.543373703956604,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 8.809400009340607,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "я",
+        "confidence": 0.3524431586265564,
+        "modelId": "slovo-510-pronoun-refit",
+        "latencyMs": 9.401899995282292,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  }
+]

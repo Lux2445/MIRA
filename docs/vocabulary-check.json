@@ -1,0 +1,9 @@
+{
+  "dictionaryEntries": 509,
+  "modelClasses": 509,
+  "newClasses": 500,
+  "reverseTranslationChecked": 509,
+  "activeModel": "slovo-509-gru",
+  "testAccuracy": 0.44620611551528877,
+  "checkedAt": "2026-10-12T18:40:49.303Z"
+}

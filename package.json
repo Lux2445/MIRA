@@ -1,0 +1,39 @@
+{
+  "name": "rsl-platform",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "db:start": "node scripts/database.mjs",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "check": "npm run typecheck --workspaces --if-present",
+    "predev": "node scripts/build-worker.mjs",
+    "prebuild": "node scripts/build-worker.mjs",
+    "setup": "node scripts/setup.mjs",
+    "test:e2e": "playwright test",
+    "tunnel": "node scripts/tunnel.mjs",
+    "format": "prettier --write \"apps/**/*.{ts,tsx,css,json,html}\" \"packages/**/*.{ts,json}\" \"scripts/*.{js,mjs,json}\" \"tests/**/*.ts\" \"*.{js,mjs,ts,json}\"",
+    "format:check": "prettier --check \"apps/**/*.{ts,tsx,css,json,html}\" \"packages/**/*.{ts,json}\" \"scripts/*.{js,mjs,json}\" \"tests/**/*.ts\" \"*.{js,mjs,ts,json}\"",
+    "mobile": "npm --prefix mobile start",
+    "mobile:android": "node scripts/mobile-start.mjs",
+    "mobile:apk": "npm --prefix mobile run android:apk",
+    "mobile:ios": "npm --prefix mobile run ios"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "embedded-postgres": "18.4.0-beta.17",
+    "esbuild": "^0.28.2",
+    "prettier": "3.6.2"
+  },
+  "overrides": {
+    "deepmerge-ts": "^8.0.0",
+    "effect": "3.22.6",
+    "glob": "15.0.5",
+    "minimatch": "11.0.13"
+  }
+}

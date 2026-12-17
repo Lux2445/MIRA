@@ -1,0 +1,67 @@
+{
+  "snapshotType": "reproducible-baseline",
+  "snapshotAt": "2026-11-08T19:31:51Z",
+  "activeModel": "slovo-510-pronoun-refit",
+  "seed": 42,
+  "dataVersion": {
+    "dataset": "slovo-510",
+    "featureVersion": 5,
+    "processedFile": "datasets/slovo-510/processed-v5.npz",
+    "processedSha256": "0ffc7779b85d4b1b2f9eba7a7541ffc885bfa122ecb018f89d664f1f15e93efc",
+    "classesFile": "datasets/slovo-510/classes.json",
+    "classesSha256": "0b61a57a84db972c68b6a09cf59e7beabf80dea6030e48e9de1e798fd08e0a72",
+    "classesCount": 510,
+    "totalSamples": 10173
+  },
+  "split": {
+    "trainSamples": 4453,
+    "validationSamples": 3061,
+    "testSamples": 2659,
+    "trainSigners": 10,
+    "validationSigners": 4,
+    "testSigners": 148,
+    "signerDisjoint": true
+  },
+  "model": {
+    "id": "slovo-510-pronoun-refit",
+    "name": "Slovo RES-TCN · 510 жестов",
+    "architecture": "res-tcn",
+    "featureVersion": 5,
+    "featureCount": 328,
+    "sequenceLength": 32,
+    "initializedFrom": "slovo-509-body-tcn",
+    "refitFrom": "slovo-510-pronoun-tcn",
+    "selectedEpoch": 35,
+    "validationSelection": "fixed epochs selected before refit",
+    "developmentValidation": {
+      "accuracy": 0.6239790918000654,
+      "loss": 1.876765251159668
+    },
+    "trainingViews": 30056,
+    "device": "cuda",
+    "durationSeconds": 235.97800254821777,
+    "weightsSha256": "75f1244124fe71b2c056d31bb68c2ec5311e1bed6a5ecc4efc6389102123b642",
+    "createdAt": "2026-10-16T09:07:17Z"
+  },
+  "metrics": {
+    "accuracy": 0.6321925535915758,
+    "precision": 0.6738052415993593,
+    "recall": 0.6323139659904365,
+    "macroF1": 0.6268614523972897,
+    "top3Accuracy": 0.811959383226777,
+    "latencyMs": 3.4763500007102266,
+    "inferenceFps": 287.658032072633,
+    "testSamples": 2659,
+    "trainSamples": 7514,
+    "validationSamples": 0,
+    "signerDisjoint": true,
+    "evaluation": "Final refit on development train+validation; original test performers excluded entirely. No independent validation score for refitted weights.",
+    "developmentValidationSamples": 3061
+  },
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.5.1+cu124",
+    "cudaAvailable": true
+  },
+  "notes": "Baseline saved before further experiments. Active model unchanged. Test is reused fixed test (not independent)."
+}

@@ -1,0 +1,68 @@
+{
+  "experiments": [
+    {
+      "model": "slovo-510-pronoun-refit",
+      "validationAccuracy": null,
+      "testAccuracy": 0.6321925535915758,
+      "selectedEpoch": 35,
+      "refitFrom": "slovo-510-pronoun-tcn",
+      "learningRate": 0.001,
+      "mixupAlpha": 0
+    },
+    {
+      "model": "slovo-510-wide-dev",
+      "validationAccuracy": 0.6272459980398563,
+      "testAccuracy": 0.5810455058292591,
+      "selectedEpoch": 38,
+      "refitFrom": null,
+      "learningRate": 0.001,
+      "mixupAlpha": 0
+    },
+    {
+      "model": "slovo-510-wide-continue-20261110",
+      "validationAccuracy": 0.6432538386148318,
+      "testAccuracy": 0.599473486273035,
+      "selectedEpoch": 60,
+      "refitFrom": null,
+      "learningRate": 0.001,
+      "mixupAlpha": 0
+    },
+    {
+      "model": "slovo-510-wide-refit-20261110",
+      "validationAccuracy": null,
+      "testAccuracy": 0.6600225648740128,
+      "selectedEpoch": 60,
+      "refitFrom": "slovo-510-wide-continue-20261110",
+      "learningRate": 0.001,
+      "mixupAlpha": 0
+    },
+    {
+      "model": "slovo-510-wide-low-lr-20261110",
+      "validationAccuracy": 0.6429271479908527,
+      "testAccuracy": 0.5964648364046634,
+      "selectedEpoch": 48,
+      "refitFrom": null,
+      "learningRate": 0.0001,
+      "mixupAlpha": 0
+    },
+    {
+      "model": "slovo-510-wide-mixup-20261110",
+      "validationAccuracy": 0.6475008167265599,
+      "testAccuracy": 0.6081233546446032,
+      "selectedEpoch": 25,
+      "refitFrom": null,
+      "learningRate": 0.0001,
+      "mixupAlpha": 0.2
+    },
+    {
+      "model": "slovo-510-wide-mixup-refit-20261110",
+      "validationAccuracy": null,
+      "testAccuracy": 0.6532531026701768,
+      "selectedEpoch": 25,
+      "refitFrom": "slovo-510-wide-mixup-20261110",
+      "learningRate": 0.0001,
+      "mixupAlpha": 0.2
+    }
+  ],
+  "caveat": "Select development experiments using validation only; reused test is a regression benchmark, not independent acceptance. Target remains 80% per class."
+}

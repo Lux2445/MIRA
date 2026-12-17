@@ -1,0 +1,18 @@
+{
+  "да": {
+    "id": "yes",
+    "sourceId": "0ffb6d63-1473-48bd-a0d8-b48e4770fd54"
+  },
+  "добрый": {
+    "id": "kind",
+    "sourceId": "4a8db032-81b1-428d-a068-3723eab37a6b"
+  },
+  "привет": {
+    "id": "hello",
+    "sourceId": "02105473-a1d2-4bfe-af7e-f7b38314973a"
+  },
+  "мир": {
+    "id": "world",
+    "sourceId": "023f5f2b-a75c-4395-8070-2404c7a835c2"
+  }
+}

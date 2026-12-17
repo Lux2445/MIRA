@@ -1,0 +1,22 @@
+{
+  "selectionRule": "Lowest validation loss; test scores not used for selection",
+  "active": "slovo-509-gru",
+  "candidates": [
+    {
+      "id": "slovo-509-gru",
+      "featureVersion": 2,
+      "validationLoss": 2.127250909805298,
+      "testAccuracy": 0.44620611551528877,
+      "macroF1": 0.4296939310929247,
+      "testSamples": 2649
+    },
+    {
+      "id": "slovo-509-trajectory-gru",
+      "featureVersion": 3,
+      "validationLoss": 2.3085196018218994,
+      "testAccuracy": 0.4194035485088713,
+      "macroF1": 0.4015149697848665,
+      "testSamples": 2649
+    }
+  ]
+}

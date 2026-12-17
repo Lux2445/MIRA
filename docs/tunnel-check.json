@@ -1,0 +1,19 @@
+{
+  "url": "https://e820-109-75-49-233.ngrok-free.app",
+  "pageStatus": 200,
+  "health": {
+    "status": "ok",
+    "database": "connected",
+    "ml": {
+      "status": "ok",
+      "modelLoaded": true,
+      "activeModel": "slovo-510-pronoun-refit",
+      "device": "cpu",
+      "cudaAvailable": false,
+      "featureSchema": "hands42-v5"
+    }
+  },
+  "referenceRangeStatus": 206,
+  "wss": "passed",
+  "checkedAt": "2026-10-16T10:00:39.912Z"
+}

@@ -1,0 +1,312 @@
+[
+  {
+    "expected": "Пока",
+    "frames": 15,
+    "trackingMs": 141.98666666653008,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "Пока",
+        "candidate": "Пока",
+        "confidence": 0.8245238065719604,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 30.275400000391528,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "Пока",
+        "confidence": 0.18459469079971313,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 12.731799999528448,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "истерик",
+        "confidence": 0.10644868016242981,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 10.851099999854341,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "воскресенье",
+        "confidence": 0.1046421229839325,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 10.165200000301411,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "Привет!",
+    "frames": 16,
+    "trackingMs": 132.14375000016298,
+    "words": [
+      "Привет!"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.9481834173202515,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 10.382100000242644,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.9141331911087036,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 11.01210000069841,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.9063417315483093,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 11.868999999933294,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.9209188222885132,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 12.42900000033842,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.9091356992721558,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 13.38229999964824,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "завтра",
+    "frames": 12,
+    "trackingMs": 168.7583333333023,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "завтра",
+        "candidate": "завтра",
+        "confidence": 0.8584480881690979,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 6.875099999888334,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "завтра",
+        "candidate": "завтра",
+        "confidence": 0.8153306841850281,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 7.9118000003290945,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "завтра",
+        "confidence": 0.5647054314613342,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 7.649899999705667,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "завтра",
+        "confidence": 0.46886634826660156,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 8.373699999538076,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "книга",
+    "frames": 18,
+    "trackingMs": 152.4944444442582,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.15515202283859253,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 8.60869999996794,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.23779864609241486,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 13.812000000143598,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.3534739017486572,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 15.635499999916647,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.4274575710296631,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 14.585099999749218,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.27924981713294983,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 16.635599999972328,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.15191411972045898,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 10.757499999272113,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "мотивация",
+        "confidence": 0.08076377213001251,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 13.640799999848241,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "хлеб",
+    "frames": 17,
+    "trackingMs": 160.98823529432582,
+    "words": [
+      "хлеб"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "хлеб",
+        "candidate": "хлеб",
+        "confidence": 0.8998175263404846,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 12.12889999987965,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хлеб",
+        "candidate": "хлеб",
+        "confidence": 0.9824840426445007,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 13.748100000157137,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хлеб",
+        "candidate": "хлеб",
+        "confidence": 0.9788499474525452,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 15.483899999708228,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хлеб",
+        "candidate": "хлеб",
+        "confidence": 0.9257399439811707,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 16.485500000271713,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хлеб",
+        "candidate": "хлеб",
+        "confidence": 0.8462870717048645,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 11.494200000015553,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "школа",
+    "frames": 13,
+    "trackingMs": 160.85384615374585,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "магазин",
+        "confidence": 0.458808958530426,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 12.592900000527152,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "магазин",
+        "confidence": 0.5771967172622681,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 14.775099999496888,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "магазин",
+        "confidence": 0.6051610112190247,
+        "modelId": "slovo-509-body-refit",
+        "latencyMs": 15.84290000027977,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  }
+]

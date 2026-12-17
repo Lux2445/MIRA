@@ -1,0 +1,403 @@
+{
+  "selection": "Validation accuracy, then validation cross entropy; fixed signer split unchanged",
+  "members": [
+    "slovo-509-gru",
+    "slovo-509-trajectory-gru"
+  ],
+  "weights": [
+    0.7000000000000001,
+    0.29999999999999993
+  ],
+  "mirrorWeight": 0.25,
+  "validation": {
+    "weight": 0.7000000000000001,
+    "mirrorWeight": 0.25,
+    "accuracy": 0.5112781954887218,
+    "loss": 1.9826866388320923
+  },
+  "trials": [
+    {
+      "weight": 0.0,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.4275907159202354,
+      "loss": 2.3085196018218994
+    },
+    {
+      "weight": 0.05,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.43935926773455375,
+      "loss": 2.228029489517212
+    },
+    {
+      "weight": 0.1,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.4481856815952926,
+      "loss": 2.1792960166931152
+    },
+    {
+      "weight": 0.15000000000000002,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.4560313828048382,
+      "loss": 2.1422417163848877
+    },
+    {
+      "weight": 0.2,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.466492317750899,
+      "loss": 2.1123812198638916
+    },
+    {
+      "weight": 0.25,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.4769532526969598,
+      "loss": 2.087681770324707
+    },
+    {
+      "weight": 0.30000000000000004,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.4883949002942138,
+      "loss": 2.06701397895813
+    },
+    {
+      "weight": 0.35000000000000003,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.4916639424648578,
+      "loss": 2.0496864318847656
+    },
+    {
+      "weight": 0.4,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.5004903563255966,
+      "loss": 2.0352530479431152
+    },
+    {
+      "weight": 0.45,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.5044132069303694,
+      "loss": 2.023425579071045
+    },
+    {
+      "weight": 0.5,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.5050670153644982,
+      "loss": 2.014026165008545
+    },
+    {
+      "weight": 0.55,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.5031055900621118,
+      "loss": 2.006967306137085
+    },
+    {
+      "weight": 0.6000000000000001,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.5034324942791762,
+      "loss": 2.0022401809692383
+    },
+    {
+      "weight": 0.65,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.5027786858450474,
+      "loss": 1.9999200105667114
+    },
+    {
+      "weight": 0.7000000000000001,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.5011441647597255,
+      "loss": 2.0001823902130127
+    },
+    {
+      "weight": 0.75,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.5014710689767898,
+      "loss": 2.00334095954895
+    },
+    {
+      "weight": 0.8,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.5011441647597255,
+      "loss": 2.00992488861084
+    },
+    {
+      "weight": 0.8500000000000001,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.4998365478914678,
+      "loss": 2.0208518505096436
+    },
+    {
+      "weight": 0.9,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.4995096436744034,
+      "loss": 2.037872076034546
+    },
+    {
+      "weight": 0.9500000000000001,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.4972213141549526,
+      "loss": 2.065140724182129
+    },
+    {
+      "weight": 1.0,
+      "mirrorWeight": 0.0,
+      "accuracy": 0.4955867930696306,
+      "loss": 2.127250909805298
+    },
+    {
+      "weight": 0.0,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.4311866623079438,
+      "loss": 2.2779860496520996
+    },
+    {
+      "weight": 0.05,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.43935926773455375,
+      "loss": 2.208930492401123
+    },
+    {
+      "weight": 0.1,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.4491663942464858,
+      "loss": 2.1639747619628906
+    },
+    {
+      "weight": 0.15000000000000002,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.461588754494933,
+      "loss": 2.1289899349212646
+    },
+    {
+      "weight": 0.2,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.473030402092187,
+      "loss": 2.100327253341675
+    },
+    {
+      "weight": 0.25,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.479568486433475,
+      "loss": 2.076280117034912
+    },
+    {
+      "weight": 0.30000000000000004,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.4864334749918274,
+      "loss": 2.055880546569824
+    },
+    {
+      "weight": 0.35000000000000003,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.4946060804184374,
+      "loss": 2.0385255813598633
+    },
+    {
+      "weight": 0.4,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.500817260542661,
+      "loss": 2.0238211154937744
+    },
+    {
+      "weight": 0.45,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.5070284406668846,
+      "loss": 2.011507511138916
+    },
+    {
+      "weight": 0.5,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.5083360575351422,
+      "loss": 2.0014212131500244
+    },
+    {
+      "weight": 0.55,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.5099705786204642,
+      "loss": 1.9934766292572021
+    },
+    {
+      "weight": 0.6000000000000001,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.510624387054593,
+      "loss": 1.9876556396484375
+    },
+    {
+      "weight": 0.65,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.5112781954887218,
+      "loss": 1.9840129613876343
+    },
+    {
+      "weight": 0.7000000000000001,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.5112781954887218,
+      "loss": 1.9826866388320923
+    },
+    {
+      "weight": 0.75,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.508989865969271,
+      "loss": 1.9839304685592651
+    },
+    {
+      "weight": 0.8,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.5102974828375286,
+      "loss": 1.9881739616394043
+    },
+    {
+      "weight": 0.8500000000000001,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.508989865969271,
+      "loss": 1.9961601495742798
+    },
+    {
+      "weight": 0.9,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.507355344883949,
+      "loss": 2.009288787841797
+    },
+    {
+      "weight": 0.9500000000000001,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.5083360575351422,
+      "loss": 2.0308051109313965
+    },
+    {
+      "weight": 1.0,
+      "mirrorWeight": 0.25,
+      "accuracy": 0.505720823798627,
+      "loss": 2.077662944793701
+    },
+    {
+      "weight": 0.0,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.4279176201372998,
+      "loss": 2.299579620361328
+    },
+    {
+      "weight": 0.05,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.435436417129781,
+      "loss": 2.232761859893799
+    },
+    {
+      "weight": 0.1,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.44655116050997057,
+      "loss": 2.1886801719665527
+    },
+    {
+      "weight": 0.15000000000000002,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.45733899967309577,
+      "loss": 2.1542131900787354
+    },
+    {
+      "weight": 0.2,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.4635501797973194,
+      "loss": 2.125886917114258
+    },
+    {
+      "weight": 0.25,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.4727034978751226,
+      "loss": 2.102060317993164
+    },
+    {
+      "weight": 0.30000000000000004,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.4825106243870546,
+      "loss": 2.0817983150482178
+    },
+    {
+      "weight": 0.35000000000000003,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.4897025171624714,
+      "loss": 2.0645151138305664
+    },
+    {
+      "weight": 0.4,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.4936253677672442,
+      "loss": 2.049826145172119
+    },
+    {
+      "weight": 0.45,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5004903563255966,
+      "loss": 2.0374772548675537
+    },
+    {
+      "weight": 0.5,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5037593984962406,
+      "loss": 2.0273072719573975
+    },
+    {
+      "weight": 0.55,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5053939195815627,
+      "loss": 2.01922869682312
+    },
+    {
+      "weight": 0.6000000000000001,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5044132069303694,
+      "loss": 2.013221502304077
+    },
+    {
+      "weight": 0.65,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5076822491010134,
+      "loss": 2.0093331336975098
+    },
+    {
+      "weight": 0.7000000000000001,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5060477280156914,
+      "loss": 2.0076918601989746
+    },
+    {
+      "weight": 0.75,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5044132069303694,
+      "loss": 2.0085344314575195
+    },
+    {
+      "weight": 0.8,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5031055900621118,
+      "loss": 2.012263774871826
+    },
+    {
+      "weight": 0.8500000000000001,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.502451781627983,
+      "loss": 2.0195746421813965
+    },
+    {
+      "weight": 0.9,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5031055900621118,
+      "loss": 2.031771421432495
+    },
+    {
+      "weight": 0.9500000000000001,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5021248774109186,
+      "loss": 2.051849842071533
+    },
+    {
+      "weight": 1.0,
+      "mirrorWeight": 0.5,
+      "accuracy": 0.5021248774109186,
+      "loss": 2.094708204269409
+    }
+  ],
+  "test": {
+    "accuracy": 0.4662136655341638,
+    "macroF1": 0.44787412218637374,
+    "testSamples": 2649
+  }
+}

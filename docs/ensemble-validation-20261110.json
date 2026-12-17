@@ -1,0 +1,1285 @@
+{
+  "members": [
+    "slovo-510-pronoun-tcn",
+    "slovo-510-wide-continue-20261110",
+    "slovo-510-wide-mixup-20261110",
+    "slovo-510-wide-auxiliary-20261110"
+  ],
+  "selection": "validation words >=80%, then mean accuracy, then cross entropy; no test predictions accessed",
+  "best": {
+    "weights": [
+      0.25,
+      0.0,
+      0.75,
+      0.0
+    ],
+    "mirrorWeight": 0.25,
+    "accuracy": 0.66187520418164,
+    "wordsAtLeast80": 241,
+    "loss": 1.6536058187484741
+  },
+  "trials": [
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6527278667102254,
+      "wordsAtLeast80": 225,
+      "loss": 1.81869637966156
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.75
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6524011760862464,
+      "wordsAtLeast80": 225,
+      "loss": 1.6747725009918213
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6537079385821627,
+      "wordsAtLeast80": 229,
+      "loss": 1.658578634262085
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6546880104541,
+      "wordsAtLeast80": 229,
+      "loss": 1.685128927230835
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6475008167265599,
+      "wordsAtLeast80": 227,
+      "loss": 1.7678433656692505
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6527278667102254,
+      "wordsAtLeast80": 222,
+      "loss": 1.7243608236312866
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6517477948382882,
+      "wordsAtLeast80": 226,
+      "loss": 1.6727451086044312
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6553413917020582,
+      "wordsAtLeast80": 231,
+      "loss": 1.6862586736679077
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6468474354786018,
+      "wordsAtLeast80": 230,
+      "loss": 1.755454659461975
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6507677229663509,
+      "wordsAtLeast80": 224,
+      "loss": 1.714135766029358
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6514211042143091,
+      "wordsAtLeast80": 230,
+      "loss": 1.7012778520584106
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6465207448546226,
+      "wordsAtLeast80": 224,
+      "loss": 1.756990671157837
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6488075792224763,
+      "wordsAtLeast80": 226,
+      "loss": 1.7382001876831055
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6471741261025808,
+      "wordsAtLeast80": 227,
+      "loss": 1.7721737623214722
+    },
+    {
+      "weights": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6435805292388108,
+      "wordsAtLeast80": 216,
+      "loss": 1.809493064880371
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6563214635739955,
+      "wordsAtLeast80": 229,
+      "loss": 1.5832233428955078
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6576282260699118,
+      "wordsAtLeast80": 229,
+      "loss": 1.5614835023880005
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6595883698137863,
+      "wordsAtLeast80": 238,
+      "loss": 1.5888365507125854
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6576282260699118,
+      "wordsAtLeast80": 240,
+      "loss": 1.6608545780181885
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6569748448219536,
+      "wordsAtLeast80": 231,
+      "loss": 1.5789746046066284
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6559947729500163,
+      "wordsAtLeast80": 233,
+      "loss": 1.5911699533462524
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.658608297941849,
+      "wordsAtLeast80": 237,
+      "loss": 1.6515190601348877
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.65828160731787,
+      "wordsAtLeast80": 228,
+      "loss": 1.6077115535736084
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6576282260699118,
+      "wordsAtLeast80": 235,
+      "loss": 1.653935194015503
+    },
+    {
+      "weights": [
+        0.25,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6537079385821627,
+      "wordsAtLeast80": 230,
+      "loss": 1.670306921005249
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6641620385494936,
+      "wordsAtLeast80": 237,
+      "loss": 1.5840331315994263
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6644887291734727,
+      "wordsAtLeast80": 240,
+      "loss": 1.5909265279769897
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6573015354459327,
+      "wordsAtLeast80": 240,
+      "loss": 1.6589196920394897
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6638353479255146,
+      "wordsAtLeast80": 239,
+      "loss": 1.6020740270614624
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6595883698137863,
+      "wordsAtLeast80": 235,
+      "loss": 1.6530137062072754
+    },
+    {
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.65828160731787,
+      "wordsAtLeast80": 234,
+      "loss": 1.6639684438705444
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6608951323097028,
+      "wordsAtLeast80": 232,
+      "loss": 1.6541948318481445
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6510944135903299,
+      "wordsAtLeast80": 229,
+      "loss": 1.7092418670654297
+    },
+    {
+      "weights": [
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6507677229663509,
+      "wordsAtLeast80": 226,
+      "loss": 1.7126781940460205
+    },
+    {
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6239790918000654,
+      "wordsAtLeast80": 204,
+      "loss": 1.876776099205017
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6514211042143091,
+      "wordsAtLeast80": 226,
+      "loss": 1.7686305046081543
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.75
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6540346292061417,
+      "wordsAtLeast80": 228,
+      "loss": 1.6446359157562256
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6566481541979745,
+      "wordsAtLeast80": 228,
+      "loss": 1.6340410709381104
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6563214635739955,
+      "wordsAtLeast80": 227,
+      "loss": 1.6634904146194458
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6488075792224763,
+      "wordsAtLeast80": 228,
+      "loss": 1.7453067302703857
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6533812479581836,
+      "wordsAtLeast80": 227,
+      "loss": 1.6910302639007568
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6527278667102254,
+      "wordsAtLeast80": 230,
+      "loss": 1.6482704877853394
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.655014701078079,
+      "wordsAtLeast80": 227,
+      "loss": 1.665403127670288
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6510944135903299,
+      "wordsAtLeast80": 228,
+      "loss": 1.7345892190933228
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6520744854622672,
+      "wordsAtLeast80": 229,
+      "loss": 1.6864007711410522
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6501143417183927,
+      "wordsAtLeast80": 228,
+      "loss": 1.6797540187835693
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6524011760862464,
+      "wordsAtLeast80": 227,
+      "loss": 1.7363572120666504
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6533812479581836,
+      "wordsAtLeast80": 229,
+      "loss": 1.7136186361312866
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6494609604704344,
+      "wordsAtLeast80": 223,
+      "loss": 1.7506133317947388
+    },
+    {
+      "weights": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6448872917347273,
+      "wordsAtLeast80": 217,
+      "loss": 1.7848176956176758
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6612218229336818,
+      "wordsAtLeast80": 235,
+      "loss": 1.5655975341796875
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6605684416857236,
+      "wordsAtLeast80": 233,
+      "loss": 1.5504424571990967
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6602417510617445,
+      "wordsAtLeast80": 237,
+      "loss": 1.5806909799575806
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.66187520418164,
+      "wordsAtLeast80": 241,
+      "loss": 1.6536058187484741
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6595883698137863,
+      "wordsAtLeast80": 234,
+      "loss": 1.5669310092926025
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6612218229336818,
+      "wordsAtLeast80": 236,
+      "loss": 1.583154559135437
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6631819666775564,
+      "wordsAtLeast80": 239,
+      "loss": 1.644971489906311
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6612218229336818,
+      "wordsAtLeast80": 233,
+      "loss": 1.5983426570892334
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6589349885658281,
+      "wordsAtLeast80": 236,
+      "loss": 1.6470632553100586
+    },
+    {
+      "weights": [
+        0.25,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6563214635739955,
+      "wordsAtLeast80": 232,
+      "loss": 1.6618889570236206
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6631819666775564,
+      "wordsAtLeast80": 235,
+      "loss": 1.5737686157226562
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6657954916693891,
+      "wordsAtLeast80": 238,
+      "loss": 1.5862056016921997
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.65828160731787,
+      "wordsAtLeast80": 234,
+      "loss": 1.6562352180480957
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6667755635413264,
+      "wordsAtLeast80": 236,
+      "loss": 1.5963960886001587
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6573015354459327,
+      "wordsAtLeast80": 229,
+      "loss": 1.6504334211349487
+    },
+    {
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6579549166938908,
+      "wordsAtLeast80": 230,
+      "loss": 1.659974455833435
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6573015354459327,
+      "wordsAtLeast80": 229,
+      "loss": 1.6487159729003906
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6484808885984972,
+      "wordsAtLeast80": 230,
+      "loss": 1.7083473205566406
+    },
+    {
+      "weights": [
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6468474354786018,
+      "wordsAtLeast80": 226,
+      "loss": 1.7107336521148682
+    },
+    {
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6210388761842535,
+      "wordsAtLeast80": 205,
+      "loss": 1.8690211772918701
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6494609604704344,
+      "wordsAtLeast80": 224,
+      "loss": 1.768496036529541
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.75
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6494609604704344,
+      "wordsAtLeast80": 225,
+      "loss": 1.6476472616195679
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6540346292061417,
+      "wordsAtLeast80": 226,
+      "loss": 1.6385917663574219
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6533812479581836,
+      "wordsAtLeast80": 226,
+      "loss": 1.6692754030227661
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6452139823587063,
+      "wordsAtLeast80": 222,
+      "loss": 1.7521286010742188
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6497876510944136,
+      "wordsAtLeast80": 228,
+      "loss": 1.6933194398880005
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6494609604704344,
+      "wordsAtLeast80": 224,
+      "loss": 1.6525466442108154
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6494609604704344,
+      "wordsAtLeast80": 224,
+      "loss": 1.6710094213485718
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6475008167265599,
+      "wordsAtLeast80": 222,
+      "loss": 1.7411803007125854
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6468474354786018,
+      "wordsAtLeast80": 224,
+      "loss": 1.6898781061172485
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6478275073505391,
+      "wordsAtLeast80": 221,
+      "loss": 1.6849266290664673
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6448872917347273,
+      "wordsAtLeast80": 217,
+      "loss": 1.7425074577331543
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6458673636066645,
+      "wordsAtLeast80": 221,
+      "loss": 1.717923879623413
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6422737667428945,
+      "wordsAtLeast80": 218,
+      "loss": 1.7561581134796143
+    },
+    {
+      "weights": [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6380267886311662,
+      "wordsAtLeast80": 213,
+      "loss": 1.789430022239685
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.655014701078079,
+      "wordsAtLeast80": 228,
+      "loss": 1.5733805894851685
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6553413917020582,
+      "wordsAtLeast80": 228,
+      "loss": 1.55948007106781
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6608951323097028,
+      "wordsAtLeast80": 232,
+      "loss": 1.5907906293869019
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6576282260699118,
+      "wordsAtLeast80": 237,
+      "loss": 1.6653131246566772
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6543613198301209,
+      "wordsAtLeast80": 229,
+      "loss": 1.5756837129592896
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6576282260699118,
+      "wordsAtLeast80": 231,
+      "loss": 1.593010663986206
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.655014701078079,
+      "wordsAtLeast80": 231,
+      "loss": 1.6562288999557495
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6553413917020582,
+      "wordsAtLeast80": 228,
+      "loss": 1.6076726913452148
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6504410323423718,
+      "wordsAtLeast80": 225,
+      "loss": 1.6577786207199097
+    },
+    {
+      "weights": [
+        0.25,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6491342698464554,
+      "wordsAtLeast80": 225,
+      "loss": 1.671847939491272
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6628552760535773,
+      "wordsAtLeast80": 236,
+      "loss": 1.5840049982070923
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6638353479255146,
+      "wordsAtLeast80": 238,
+      "loss": 1.5979158878326416
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6608951323097028,
+      "wordsAtLeast80": 233,
+      "loss": 1.669842004776001
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6566481541979745,
+      "wordsAtLeast80": 235,
+      "loss": 1.607600212097168
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6563214635739955,
+      "wordsAtLeast80": 229,
+      "loss": 1.6633671522140503
+    },
+    {
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6497876510944136,
+      "wordsAtLeast80": 224,
+      "loss": 1.6720702648162842
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6507677229663509,
+      "wordsAtLeast80": 227,
+      "loss": 1.6612968444824219
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6399869323750408,
+      "wordsAtLeast80": 222,
+      "loss": 1.723475694656372
+    },
+    {
+      "weights": [
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6396602417510617,
+      "wordsAtLeast80": 220,
+      "loss": 1.7247685194015503
+    },
+    {
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6164652074485463,
+      "wordsAtLeast80": 208,
+      "loss": 1.8840315341949463
+    }
+  ],
+  "samples": 3061,
+  "classes": 510
+}

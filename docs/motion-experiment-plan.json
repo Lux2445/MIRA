@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-14",
+  "target": "Top-1 accuracy >80% across all 509 classes; no coverage filtering",
+  "dataset": "slovo-509",
+  "trainSamples": 4445,
+  "validationSamples": 3059,
+  "testSamples": 2649,
+  "split": "Existing fixed signer-disjoint split; no samples moved",
+  "featureVersion": 4,
+  "features": "Sequence-centered wrist trajectories scaled by median palm size, local hand shapes and velocities",
+  "candidates": [
+    "slovo-509-motion-gru",
+    "slovo-509-motion-tcn"
+  ],
+  "selection": "Highest validation accuracy at the minimum-validation-loss checkpoint, then lower validation loss. Compare existing ensemble validation accuracy 0.5112781954887218. Test metrics not used for selection.",
+  "augmentation": "Training only: mirror, boundary crop, motion scale and translation, brief detector gaps",
+  "testCaveat": "Previously used fixed test set; regression evaluation, not a fresh untouched final acceptance set",
+  "bodyExperiment": {
+    "featureVersion": 5,
+    "source": "Original CRC-verified Slovo videos; shoulder anchors from pose.task at one frame per second",
+    "samples": "Same 10153 IDs, same 509 classes and fixed signer split",
+    "candidate": "slovo-509-body-tcn",
+    "selection": "Maximum validation top-1 accuracy, ties by minimum cross entropy. Optional blending on validation only.",
+    "testCaveat": "Fixed reused test set; webcam performance evaluated separately",
+    "initialization": "Optional weights from motion TCN trained on the identical training signers; no test or validation training"
+  },
+  "finalRefitProtocol": {
+    "date": "2026-10-15",
+    "rule": "After development selection, fit on original train+validation (7504 samples), with the same initialization as development and selectedEpoch fixed by development validation. AdamW .001, decay .5 at half and 80% of fixed duration; original augmentation. Original 2649 test IDs never included. No checkpoint selection on test.",
+    "reporting": "The refitted model has no independent validation score; report original test result and development selection separately. No claim of preserving three-way split during final refit."
+  }
+}

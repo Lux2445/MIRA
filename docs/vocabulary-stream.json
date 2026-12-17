@@ -1,0 +1,332 @@
+[
+  {
+    "expected": "Пока",
+    "frames": 15,
+    "trackingMs": 138.70000000024837,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.5793036818504333,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 9.180199998809258,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.7343722581863403,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 7.015099999989616,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "слон",
+        "confidence": 0.8322243690490723,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 7.284200000867713,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "слон",
+        "confidence": 0.8147603273391724,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 7.637599999725353,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "Привет!",
+    "frames": 17,
+    "trackingMs": 123.5588235293022,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.6886489391326904,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 7.210399999166839,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.6860807538032532,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 8.246599998528836,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.5454767346382141,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 9.027200001582969,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.6471546292304993,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 9.618399999453686,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "confidence": 0.773279070854187,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 10.231500000372762,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "завтра",
+    "frames": 17,
+    "trackingMs": 120.42352941172088,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.4762765169143677,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 6.375600001774728,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.6003597974777222,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 6.827400000474881,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.5461275577545166,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 7.862599999498343,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.5147897601127625,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 8.009999997739214,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.5172870755195618,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 8.548800000426127,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "книга",
+    "frames": 22,
+    "trackingMs": 124.45909090898931,
+    "words": [
+      "книга"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.7291194200515747,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 6.395699998392956,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "книга",
+        "confidence": 0.7619873881340027,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 6.90980000217678,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.6000121831893921,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 7.203599998319987,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.4855954945087433,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 8.08590000087861,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "книга",
+        "confidence": 0.8827943205833435,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 7.912900000519585,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "книга",
+        "confidence": 0.9174956679344177,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 8.696200002304977,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "книга",
+        "confidence": 0.9208508729934692,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 8.853000003000489,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "книга",
+        "confidence": 0.9203617572784424,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 9.571500002493849,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "хлеб",
+    "frames": 22,
+    "trackingMs": 122.15000000003387,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.5163187980651855,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 7.261099999595899,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "хлеб",
+        "confidence": 0.8372639417648315,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 8.002300000953255,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хлеб",
+        "confidence": 0.7945154905319214,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 8.8261999990209,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.6459625363349915,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 9.78449999820441,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.5983697772026062,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 10.15920000281767,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.4578920602798462,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 10.93830000172602,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.35168030858039856,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 11.535099998582155,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "школа",
+    "frames": 17,
+    "trackingMs": 124.3764705882572,
+    "words": [
+      "школа"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "школа",
+        "confidence": 0.9422164559364319,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 7.540299997344846,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "школа",
+        "confidence": 0.9352462291717529,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 8.21150000047055,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "школа",
+        "confidence": 0.8914153575897217,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 9.413300002051983,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "школа",
+        "confidence": 0.8662635684013367,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 9.987000001274282,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "школа",
+        "confidence": 0.8257306814193726,
+        "modelId": "slovo-509-gru",
+        "latencyMs": 10.41590000022552,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  }
+]

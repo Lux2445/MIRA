@@ -1,0 +1,429 @@
+{
+  "model": "slovo-510-pronoun-refit",
+  "generatedAt": "2026-11-08T19:30:30Z",
+  "weightsSha256": "75f1244124fe71b2c056d31bb68c2ec5311e1bed6a5ecc4efc6389102123b642",
+  "dataset": "slovo-510",
+  "featureVersion": 5,
+  "classes": 510,
+  "testSamples": 2659,
+  "trainSamples": 4453,
+  "validationSamples": 3061,
+  "trainSigners": 10,
+  "validationSigners": 4,
+  "testSigners": 148,
+  "signerLeakage": {
+    "train&val": 0,
+    "train&test": 0,
+    "val&test": 0
+  },
+  "overall": {
+    "accuracy": 0.6321925535915758,
+    "macroF1": 0.6268614523972897,
+    "top3": 0.811959383226777,
+    "precision": 0.6738052415993593,
+    "recall": 0.6323139659904365
+  },
+  "mirrorVariants": {
+    "0.0": {
+      "accuracy": 0.6321925535915758,
+      "macroF1": 0.6268614523972897,
+      "top3": 0.811959383226777
+    },
+    "0.25": {
+      "accuracy": 0.6336968785257616,
+      "macroF1": 0.6284077095322375,
+      "top3": 0.8130876269274163
+    },
+    "0.5": {
+      "accuracy": 0.6344490409928545,
+      "macroF1": 0.6310940291522154,
+      "top3": 0.8134637081609628
+    }
+  },
+  "perClassSummary": {
+    "wordsWithZeroAccuracy": 19,
+    "wordsAbove90": 90,
+    "wordsAbove80": 219,
+    "wordsBelow50": 151,
+    "minSamplesPerClass": 4
+  },
+  "worstClasses": [
+    {
+      "word": "начать",
+      "samples": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "счастливый",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "злой",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "красный",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "завтра",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "трусливо",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "август",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "смешной",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "агрессивный",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "двенадцать",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "зло",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "больше",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "ждать",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "весёлый",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "временный",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "голова",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "восемь",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "шесть",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "кошка",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "я",
+      "samples": 10,
+      "correct": 1,
+      "accuracy": 0.1
+    }
+  ],
+  "worstSigners": [
+    {
+      "signer": "5a1e657dca17f2e11a30bf328bc3f899",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    {
+      "signer": "50334f2a79561498829a34a2c90984b1",
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    {
+      "signer": "957c17229962f4d6fb9c3499dc7cde68",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    {
+      "signer": "b34ac47997680835ece485b13845fefd",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    {
+      "signer": "ae7548712ebba39f87c993e4eb8c98f4",
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    {
+      "signer": "04eddc2aeea2c8c62692959d345d85be",
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    {
+      "signer": "312a0e41da632dee15d080ff3f63039f",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    {
+      "signer": "e4e54d56f96b94ab4fbe5d4d6fa64099",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    {
+      "signer": "c6a3551b06fed4115d6c846c7d03bb0d",
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    {
+      "signer": "9ab234778542721e6e2af91ff1525d5b",
+      "correct": 0,
+      "total": 1,
+      "accuracy": 0.0
+    },
+    {
+      "signer": "3cd40fe067e7479131fb2f36fb496a19",
+      "correct": 1,
+      "total": 15,
+      "accuracy": 0.06666666666666667
+    },
+    {
+      "signer": "3d72fb142e22f3d3eecfb01fd0ac533c",
+      "correct": 1,
+      "total": 6,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "signer": "bd4e2755d88d8d835a07df3c78cdfc3c",
+      "correct": 2,
+      "total": 8,
+      "accuracy": 0.25
+    },
+    {
+      "signer": "154a5a96cdb51a98d40895acdcc0de60",
+      "correct": 2,
+      "total": 8,
+      "accuracy": 0.25
+    },
+    {
+      "signer": "3bb869551201cb9e68e52bec47d6894a",
+      "correct": 2,
+      "total": 7,
+      "accuracy": 0.2857142857142857
+    }
+  ],
+  "bestSigners": [
+    {
+      "signer": "b6bc47e76a066769495f3a22455713b5",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "signer": "a5acf34bae293cb13b5b83c45d7cdc0b",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "signer": "9aa7e7c54814e846453b15add11acbb6",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "signer": "2d6faeea366feab5c638033e5d0b241a",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    {
+      "signer": "3ec3e73c6c82b3bf81555a099aa99cb8",
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    }
+  ],
+  "signerAccuracyStats": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.6466055003120953,
+    "std": 0.27850512951563416
+  },
+  "topConfusedPairs": [
+    {
+      "true": "счастливый",
+      "predicted": "счастье",
+      "count": 5
+    },
+    {
+      "true": "голова",
+      "predicted": "одаренный",
+      "count": 5
+    },
+    {
+      "true": "ты",
+      "predicted": "тебе",
+      "count": 4
+    },
+    {
+      "true": "смешной",
+      "predicted": "смеяться",
+      "count": 4
+    },
+    {
+      "true": "больше",
+      "predicted": "большой",
+      "count": 4
+    },
+    {
+      "true": "я",
+      "predicted": "мне",
+      "count": 4
+    },
+    {
+      "true": "добрый",
+      "predicted": "доброта",
+      "count": 3
+    },
+    {
+      "true": "потом",
+      "predicted": "после",
+      "count": 3
+    },
+    {
+      "true": "счастье",
+      "predicted": "счастливый",
+      "count": 3
+    },
+    {
+      "true": "женщина",
+      "predicted": "девочка",
+      "count": 3
+    },
+    {
+      "true": "тогда",
+      "predicted": "попугай",
+      "count": 3
+    },
+    {
+      "true": "скорбеть",
+      "predicted": "печаль",
+      "count": 3
+    },
+    {
+      "true": "двенадцать",
+      "predicted": "двенадцатый",
+      "count": 3
+    },
+    {
+      "true": "шестнадцать",
+      "predicted": "шестой",
+      "count": 3
+    },
+    {
+      "true": "голодный",
+      "predicted": "голод",
+      "count": 3
+    },
+    {
+      "true": "обеспокоен",
+      "predicted": "беспокойство",
+      "count": 3
+    },
+    {
+      "true": "жалость",
+      "predicted": "сожалеть",
+      "count": 3
+    },
+    {
+      "true": "страдание",
+      "predicted": "дистресс",
+      "count": 3
+    },
+    {
+      "true": "шутить",
+      "predicted": "играть",
+      "count": 3
+    },
+    {
+      "true": "назад",
+      "predicted": "завтра",
+      "count": 3
+    },
+    {
+      "true": "смириться",
+      "predicted": "послушный",
+      "count": 3
+    },
+    {
+      "true": "продолжительность",
+      "predicted": "продолжить",
+      "count": 3
+    },
+    {
+      "true": "радостный",
+      "predicted": "возрадоваться",
+      "count": 3
+    },
+    {
+      "true": "шесть",
+      "predicted": "шестой",
+      "count": 3
+    },
+    {
+      "true": "начать",
+      "predicted": "начинать",
+      "count": 3
+    }
+  ]
+}

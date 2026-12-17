@@ -1,0 +1,19 @@
+{
+  "fixture": "Dictionary reference videos, not held-out people",
+  "steps": [
+    {
+      "sign": "я",
+      "text": ""
+    },
+    {
+      "sign": "ты",
+      "text": ""
+    },
+    {
+      "sign": "любить",
+      "text": "Любить."
+    }
+  ],
+  "expected": "Я тебя люблю.",
+  "passed": false
+}

@@ -1,0 +1,6 @@
+{
+  "model": "slovo-510-wide-continue-20261110",
+  "maximumLogitError": 3.814697265625e-06,
+  "passed": true,
+  "caveat": "Affine normalization equivalence without clipping; clipping can still change saturated features."
+}

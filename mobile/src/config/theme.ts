@@ -1,0 +1,57 @@
+import { StyleSheet } from 'react-native';
+export const colors = {
+  background: '#0B0D12',
+  surface: '#14161E',
+  card: '#1B1E28',
+  border: '#2A2D3B',
+  text: '#F3F3F5',
+  muted: '#A0A4B4',
+  accent: '#858CFF',
+  success: '#65D9B4',
+  error: '#FF98A0',
+};
+export const styles = StyleSheet.create({
+  page: { flex: 1, backgroundColor: colors.background },
+  content: {
+    padding: 20,
+    gap: 18,
+    paddingBottom: 36,
+    width: '100%',
+    maxWidth: 900,
+    alignSelf: 'center',
+  },
+  card: {
+    backgroundColor: colors.surface,
+    borderColor: colors.border,
+    borderWidth: 1,
+    borderRadius: 22,
+    padding: 18,
+    gap: 12,
+  },
+  title: {
+    color: colors.text,
+    fontSize: 28,
+    fontWeight: '700',
+    letterSpacing: -0.8,
+  },
+  subtitle: { color: colors.text, fontSize: 18, fontWeight: '600' },
+  text: { color: colors.text, fontSize: 16, lineHeight: 24 },
+  muted: { color: colors.muted, fontSize: 14, lineHeight: 21 },
+  input: {
+    color: colors.text,
+    backgroundColor: colors.background,
+    borderColor: colors.border,
+    borderWidth: 1,
+    borderRadius: 14,
+    padding: 14,
+    minHeight: 50,
+    fontSize: 16,
+  },
+  row: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    flexWrap: 'wrap',
+  },
+  error: { color: colors.error, fontSize: 14, lineHeight: 21 },
+});

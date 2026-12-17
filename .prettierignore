@@ -1,0 +1,11 @@
+node_modules/
+.runtime/
+datasets/
+models/
+**/dist/
+**/.venv/
+**/__pycache__/
+apps/web/public/vision/
+test-results/
+package-lock.json
+docs/*-words.json

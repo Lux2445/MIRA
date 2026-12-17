@@ -1,0 +1,11 @@
+[tool.black]
+line-length = 100
+target-version = ['py312']
+extend-exclude = '''
+/(\.venv|\.runtime|node_modules|datasets|models|__pycache__|dist)/
+'''
+
+[tool.isort]
+profile = 'black'
+line_length = 100
+skip_glob = ['**/.venv/**', '**/.runtime/**', '**/__pycache__/**']

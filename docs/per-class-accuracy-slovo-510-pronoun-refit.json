@@ -1,0 +1,3062 @@
+[
+ {
+  "word": "вода",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "да",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "дом",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "друг",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "любить",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "плохой",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "работать",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "семья",
+  "samples": 4,
+  "correct": 4,
+  "accuracy": 1.0
+ },
+ {
+  "word": "хороший",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "белый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "пятница",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "рыба",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "улица",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "время",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "зима",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "понедельник",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "знать",
+  "samples": 6,
+  "correct": 4,
+  "accuracy": 0.6666666666666666
+ },
+ {
+  "word": "большой",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "весна",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "счастливый",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "мой",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "стоять",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "твой",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "еда",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "сестра",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "говорить",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "книга",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "писать",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "добрый",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "есть",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "ребёнок",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "мы",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "читать",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "черный",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "магазин",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "почему",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "осень",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "день",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "маленький",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "утро",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "сегодня",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "слушать",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "смотреть",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "год",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "деньги",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "злой",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "среда",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "хорошо",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "вечер",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "красный",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "Пока",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "вчера",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "Привет!",
+  "samples": 6,
+  "correct": 3,
+  "accuracy": 0.5
+ },
+ {
+  "word": "воскресенье",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "грустный",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "ты",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "хлеб",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "ночь",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "город",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "четверг",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "синий",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "идти",
+  "samples": 4,
+  "correct": 1,
+  "accuracy": 0.25
+ },
+ {
+  "word": "старый",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "неделя",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "когда",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "брат",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "новый",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "человек",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "пить",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "месяц",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "вторник",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "завтра",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "школа",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "лето",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "красивый",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "суббота",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "что",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "недовольный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "задерживать",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "смелость",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "тигр",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "девять",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "вечный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "активный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "тысяча",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "рано",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "Прощание",
+  "samples": 6,
+  "correct": 6,
+  "accuracy": 1.0
+ },
+ {
+  "word": "коричневый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "острый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "положить",
+  "samples": 9,
+  "correct": 7,
+  "accuracy": 0.7777777777777778
+ },
+ {
+  "word": "затягивать",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "восток",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "дятел",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "билет",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "предыдущий",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "медленный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "отец",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "лечь",
+  "samples": 7,
+  "correct": 5,
+  "accuracy": 0.7142857142857143
+ },
+ {
+  "word": "потрясающий",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "искать",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "олень",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "веселиться",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "отношение",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "бояться",
+  "samples": 6,
+  "correct": 2,
+  "accuracy": 0.3333333333333333
+ },
+ {
+  "word": "верный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "вилять",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "потом",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "жена",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "различный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "постепенно",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "проныра",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "крокодил",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "счастье",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "цвета",
+  "samples": 6,
+  "correct": 3,
+  "accuracy": 0.5
+ },
+ {
+  "word": "двадцать",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "способ",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "невозможный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "печаль",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "продать",
+  "samples": 7,
+  "correct": 7,
+  "accuracy": 1.0
+ },
+ {
+  "word": "неверие",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "сумка",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "солнце",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "нежный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "чистый",
+  "samples": 4,
+  "correct": 2,
+  "accuracy": 0.5
+ },
+ {
+  "word": "десятый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "доминирующий",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "молодой",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "обнимать",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "быстрый",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "неприятный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "угрюмый",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "последний",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "сочувствие",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "нуждаться",
+  "samples": 7,
+  "correct": 5,
+  "accuracy": 0.7142857142857143
+ },
+ {
+  "word": "отрицательный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "розовый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "до",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "декабрь",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "мышь",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "беспокоящий",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "динозавр",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "первый",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "немного",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "тридцать",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "жаркий",
+  "samples": 8,
+  "correct": 6,
+  "accuracy": 0.75
+ },
+ {
+  "word": "адаптивный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "смеяться",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "трусливо",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "страшный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "подозревать",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "брюзжать",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "мотивировать",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "свинья",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "прозрачный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "продолжить",
+  "samples": 8,
+  "correct": 2,
+  "accuracy": 0.25
+ },
+ {
+  "word": "разочарованный",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "желать",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "мужчина",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "самоконтроль",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "дельфин",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "десять",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "мочь",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "самовосприятие",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "помесь",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "ключ",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "юг",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "держать",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "довольство",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "занятый",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "бумага",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "место",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "женщина",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "суматоха",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "горе",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "тёплый",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "платить",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "ежедневный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "ежик",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "терпеть",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "благополучие",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "пятнадцать",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "который",
+  "samples": 11,
+  "correct": 8,
+  "accuracy": 0.7272727272727273
+ },
+ {
+  "word": "будущее",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "календарь",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "страсть",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "спросить",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "необходимый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "влюбиться",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "август",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "логичный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "павлин",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "остаться",
+  "samples": 10,
+  "correct": 8,
+  "accuracy": 0.8
+ },
+ {
+  "word": "вверх",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "четвертый",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "ошарашенный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "сожалеть",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "кусок",
+  "samples": 7,
+  "correct": 3,
+  "accuracy": 0.42857142857142855
+ },
+ {
+  "word": "клюв",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "самопроверка",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "должен",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "получить",
+  "samples": 9,
+  "correct": 5,
+  "accuracy": 0.5555555555555556
+ },
+ {
+  "word": "мгновение",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "бежевый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "ранний",
+  "samples": 9,
+  "correct": 7,
+  "accuracy": 0.7777777777777778
+ },
+ {
+  "word": "верить",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "высокомерный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "рыдать",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "приятный",
+  "samples": 6,
+  "correct": 1,
+  "accuracy": 0.16666666666666666
+ },
+ {
+  "word": "рот",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "осел",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "восемнадцать",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "ленность",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "сильный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "очень",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "направление",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "охотно",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "презрение",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "путешествие",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "расслабление",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "цвет",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "объективный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "поверхностный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "сверху",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "амбициозный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "жираф",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "стойкость",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "голод",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "тогда",
+  "samples": 11,
+  "correct": 4,
+  "accuracy": 0.36363636363636365
+ },
+ {
+  "word": "прагматичный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "плакать",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "орел",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "пир",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "ползанье",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "пятьсот",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "самоанализ",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "редко",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "сторона",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "сарказм",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "инициатива",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "лошадь",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "переводить",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "зверь",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "дешёвый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "возбуждение",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "левый",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "распределять",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "дважды",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "рычать",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "бегемот",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "скорбеть",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "уже",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "белка",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "ноль",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "скромный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "ранее",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "смешной",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "шестой",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "особенный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "час",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "крыло",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "агрессивный",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "верблюд",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "сомнение",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "ошеломить",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "забота",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "чудесный",
+  "samples": 10,
+  "correct": 7,
+  "accuracy": 0.7
+ },
+ {
+  "word": "доверять",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "корова",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "восхищаться",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "обеспокоенный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "довольный",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "слабость",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "отвращение",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "рассеянный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "двенадцать",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "доброта",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "ошибка",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "изможденный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "шестнадцать",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "зло",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "голос",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "больше",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "бывший",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "голодный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "обеспокоен",
+  "samples": 8,
+  "correct": 2,
+  "accuracy": 0.25
+ },
+ {
+  "word": "миленький",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "добропорядочность",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "часы",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "перед",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "жалость",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "торжественный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "вечность",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "дистресс",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "страдание",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "жаждущий",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "лежать",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "вдохновлять",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "октябрь",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "нас",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "шутить",
+  "samples": 7,
+  "correct": 3,
+  "accuracy": 0.42857142857142855
+ },
+ {
+  "word": "часть",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "лягушка",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "курица",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "после",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "осторожный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "медведь",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "шестьдесят",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "назад",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "канун",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "лицемерный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "обещать",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "волк",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "адаптивность",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "уверен",
+  "samples": 8,
+  "correct": 4,
+  "accuracy": 0.5
+ },
+ {
+  "word": "девяносто",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "ждать",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "свет",
+  "samples": 8,
+  "correct": 4,
+  "accuracy": 0.5
+ },
+ {
+  "word": "откладывать",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "картина",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "если",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "мурашки",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "водоплавающее",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "влюбленный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "весёлый",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "гений",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "причина",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "смириться",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "одежда",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "между",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "покаяние",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "налог",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "начинать",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "продолжительность",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "их",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "под",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "милосердный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "муж",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "тот",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "зоопарк",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "навсегда",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "подавленный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "разъяренный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "мне",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "испуганный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "отложенный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "сказать",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "глупый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "от",
+  "samples": 9,
+  "correct": 8,
+  "accuracy": 0.8888888888888888
+ },
+ {
+  "word": "испорченный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "сердце",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "временный",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "миграция",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "там",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "клетка",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "скоро",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "голова",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "грязный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "стыдно",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "имя",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "радостный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "другой",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "мир",
+  "samples": 4,
+  "correct": 2,
+  "accuracy": 0.5
+ },
+ {
+  "word": "рога",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "змея",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "запасливый",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "мальчик",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "попугай",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "плавник",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "всегда",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "зависть",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "второй",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "гнездо",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "агрессия",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "встретить",
+  "samples": 6,
+  "correct": 2,
+  "accuracy": 0.3333333333333333
+ },
+ {
+  "word": "жизнь",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "Лопата",
+  "samples": 10,
+  "correct": 8,
+  "accuracy": 0.8
+ },
+ {
+  "word": "наблюдательность",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "лучше",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "запад",
+  "samples": 6,
+  "correct": 5,
+  "accuracy": 0.8333333333333334
+ },
+ {
+  "word": "поздний",
+  "samples": 10,
+  "correct": 8,
+  "accuracy": 0.8
+ },
+ {
+  "word": "населять",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "наслаждайся",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "коза",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "никто",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "ожидать",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "гордый",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "изменить",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "предпочитать",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "сзади",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "нераскрашенный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "правша",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "акула",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "позволить",
+  "samples": 11,
+  "correct": 9,
+  "accuracy": 0.8181818181818182
+ },
+ {
+  "word": "разумный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "восемь",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "безразличие",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "зубы",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "лев",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "возрадоваться",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "неуважение",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "самоосознание",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "бледный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "безумно",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "подлинный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "бык",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "дорога",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "шесть",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "боюсь",
+  "samples": 8,
+  "correct": 1,
+  "accuracy": 0.125
+ },
+ {
+  "word": "продуманный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "возможный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "двенадцатый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "ужасный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "восьмой",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "сорок",
+  "samples": 6,
+  "correct": 6,
+  "accuracy": 1.0
+ },
+ {
+  "word": "терпение",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "вред",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "отложить",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "копыто",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "откусывание",
+  "samples": 6,
+  "correct": 6,
+  "accuracy": 1.0
+ },
+ {
+  "word": "жадный",
+  "samples": 4,
+  "correct": 1,
+  "accuracy": 0.25
+ },
+ {
+  "word": "народ",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "домогаться",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "модный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "мотивация",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "девятьсот",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "дружелюбный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "целый",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "оживленный",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "днем",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "ленивый",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "застенчивый",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "купить",
+  "samples": 6,
+  "correct": 2,
+  "accuracy": 0.3333333333333333
+ },
+ {
+  "word": "начало",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "миллион",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "пренебрежение",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "два",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "постоянный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "бабочка",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "строгий",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "собирать",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "вероятно",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "враждебный",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "аниматор",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "девочка",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "комар",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "фиолетовый",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "начать",
+  "samples": 7,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "петух",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "минута",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "тебе",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "воротник",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "слон",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "страдать",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "внутреннее",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "кошка",
+  "samples": 5,
+  "correct": 0,
+  "accuracy": 0.0
+ },
+ {
+  "word": "птица",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "красноватый",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "письмо",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "слышать",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "вой",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "лиса",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "аккуратный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "невиновный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "вещь",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "против",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "одаренный",
+  "samples": 4,
+  "correct": 3,
+  "accuracy": 0.75
+ },
+ {
+  "word": "семь",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "много",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "неудобно",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "восемьсот",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "играть",
+  "samples": 7,
+  "correct": 4,
+  "accuracy": 0.5714285714285714
+ },
+ {
+  "word": "не",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "носорог",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "непреклонный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "воздух",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "понять",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "однажды",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "удивлён",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "горюющий",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "паук",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "обезьяна",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "трудный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "значит",
+  "samples": 9,
+  "correct": 5,
+  "accuracy": 0.5555555555555556
+ },
+ {
+  "word": "послушный",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "горький",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "жажда",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "восхищение",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "болит",
+  "samples": 8,
+  "correct": 8,
+  "accuracy": 1.0
+ },
+ {
+  "word": "беспокойный",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "изношенный",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "худший",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "злобный",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "пингвин",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "ноябрь",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "ничего",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "четырнадцать",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "истерик",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "искренний",
+  "samples": 5,
+  "correct": 5,
+  "accuracy": 1.0
+ },
+ {
+  "word": "облегчение",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "ответить",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "девятый",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "любовь",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "остановиться",
+  "samples": 10,
+  "correct": 10,
+  "accuracy": 1.0
+ },
+ {
+  "word": "беспокойство",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "животное",
+  "samples": 5,
+  "correct": 3,
+  "accuracy": 0.6
+ },
+ {
+  "word": "довольно",
+  "samples": 5,
+  "correct": 1,
+  "accuracy": 0.2
+ },
+ {
+  "word": "горевать",
+  "samples": 5,
+  "correct": 2,
+  "accuracy": 0.4
+ },
+ {
+  "word": "твердый",
+  "samples": 5,
+  "correct": 4,
+  "accuracy": 0.8
+ },
+ {
+  "word": "оставить",
+  "samples": 6,
+  "correct": 4,
+  "accuracy": 0.6666666666666666
+ },
+ {
+  "word": "я",
+  "samples": 10,
+  "correct": 1,
+  "accuracy": 0.1
+ }
+]

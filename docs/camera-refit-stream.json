@@ -1,0 +1,377 @@
+[
+  {
+    "expected": "Пока",
+    "frames": 15,
+    "trackingMs": 135.66666666666666,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "Пока",
+        "candidate": "Пока",
+        "confidence": 0.9045450687408447,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 7.274700001289602,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "Пока",
+        "confidence": 0.3892887830734253,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 7.783199995174073,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "истерик",
+        "confidence": 0.0939980298280716,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 8.195100002922118,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "от",
+        "confidence": 0.04944927245378494,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 8.713600000191946,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "Привет!",
+    "frames": 17,
+    "trackingMs": 124.05882353028831,
+    "words": [
+      "Привет!"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.8602036833763123,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 8.306499999889638,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.9213823676109314,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 9.169699995254632,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.8883466720581055,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 10.015200001362246,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.9065141081809998,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 12.103499997465406,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.939731776714325,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 12.127399997552857,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "завтра",
+    "frames": 17,
+    "trackingMs": 122.78235294056289,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "завтра",
+        "candidate": "завтра",
+        "confidence": 0.939491331577301,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 7.167299998400267,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "завтра",
+        "candidate": "завтра",
+        "confidence": 0.8282091021537781,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 7.569800000055693,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "завтра",
+        "confidence": 0.6011839509010315,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 7.973499996296596,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "завтра",
+        "confidence": 0.39386650919914246,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 8.656500001961831,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "завтра",
+        "confidence": 0.24908509850502014,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 9.086700003535952,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "книга",
+    "frames": 22,
+    "trackingMs": 124.41363636336543,
+    "words": [
+      "книга"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.6503162384033203,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 6.804599994211458,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.7177048921585083,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 7.8145000006770715,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "книга",
+        "candidate": "книга",
+        "confidence": 0.8466026186943054,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 8.019599998078775,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "книга",
+        "candidate": "книга",
+        "confidence": 0.8936224579811096,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 8.346299997356255,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "книга",
+        "candidate": "книга",
+        "confidence": 0.8534376621246338,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 8.756499999435619,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.5413340926170349,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 9.55959999555489,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.3621390163898468,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 10.020499998063315,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "акула",
+        "confidence": 0.22292232513427734,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 10.297300003003329,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "хлеб",
+    "frames": 21,
+    "trackingMs": 126.91904761997007,
+    "words": [
+      "хлеб"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "значит",
+        "confidence": 0.10308124125003815,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 7.867799999075942,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "значит",
+        "confidence": 0.18293170630931854,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 7.815700002538506,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "значит",
+        "confidence": 0.22295118868350983,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 8.466699997370597,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "хлеб",
+        "candidate": "хлеб",
+        "confidence": 0.9271296858787537,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 9.33939999958966,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хлеб",
+        "candidate": "хлеб",
+        "confidence": 0.9558424353599548,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 10.407199995825067,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хлеб",
+        "candidate": "хлеб",
+        "confidence": 0.883377730846405,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 11.218200001167133,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "хлеб",
+        "confidence": 0.7381299138069153,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 11.962700002186466,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "хлеб",
+        "confidence": 0.44594135880470276,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 12.732700000924524,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "школа",
+    "frames": 17,
+    "trackingMs": 125.52941176602069,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "школа",
+        "confidence": 0.452481746673584,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 8.257600005890708,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "магазин",
+        "confidence": 0.30410999059677124,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 9.530999996059109,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "магазин",
+        "confidence": 0.297823965549469,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 10.326099996746052,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "магазин",
+        "confidence": 0.3609168827533722,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 11.247200003708713,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "магазин",
+        "confidence": 0.3133676052093506,
+        "modelId": "slovo-camera-509-refit",
+        "latencyMs": 11.954000001423992,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  }
+]

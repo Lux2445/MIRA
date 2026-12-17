@@ -1,0 +1,637 @@
+[
+  {
+    "expected": "вода",
+    "frames": 21,
+    "trackingMs": 125.80476190451355,
+    "words": [
+      "вода"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "вода",
+        "confidence": 0.9934971332550049,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 12.18449999942095,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "вода",
+        "confidence": 0.9949924349784851,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 10.46920000044338,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "вода",
+        "confidence": 0.995201826095581,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 12.106599999242462,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "вода",
+        "confidence": 0.9957720637321472,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 13.338999999177759,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "вода",
+        "confidence": 0.9955731630325317,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 15.171000000918866,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "вода",
+        "confidence": 0.9960246086120605,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 15.778000000864267,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "вода",
+        "confidence": 0.9957931041717529,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 17.42750000084925,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "да",
+    "frames": 18,
+    "trackingMs": 122.63888888909585,
+    "words": [
+      "да"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "да",
+        "confidence": 0.9979775547981262,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 7.855300000301213,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "да",
+        "confidence": 0.9975244402885437,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 8.602800000517163,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "да",
+        "confidence": 0.9986326098442078,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 9.502500000962755,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "да",
+        "confidence": 0.9978622794151306,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 10.204099999100436,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "да",
+        "confidence": 0.9984806180000305,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 11.131899998872541,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "дом",
+    "frames": 20,
+    "trackingMs": 120.87999999998138,
+    "words": [
+      "дом"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "дом",
+        "confidence": 0.9988470077514648,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 10.177500000281725,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "дом",
+        "confidence": 0.9991274476051331,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 11.465499999758322,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "дом",
+        "confidence": 0.9987173080444336,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 13.305000000400469,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "дом",
+        "confidence": 0.9984027743339539,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 15.680900000006659,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "дом",
+        "confidence": 0.9981135129928589,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 15.408999999635853,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "дом",
+        "confidence": 0.9984052777290344,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 16.780599999037804,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "друг",
+    "frames": 22,
+    "trackingMs": 119.90000000011854,
+    "words": [
+      "друг"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "друг",
+        "confidence": 0.9963110089302063,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 9.766400000444264,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "друг",
+        "confidence": 0.9960442781448364,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 11.783399999330868,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "друг",
+        "confidence": 0.9965901374816895,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 12.61739999972633,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "друг",
+        "confidence": 0.9956430196762085,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 14.107000000876724,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "друг",
+        "confidence": 0.9951399564743042,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 15.602600000420352,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "друг",
+        "confidence": 0.9935547709465027,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 17.30660000066564,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "друг",
+        "confidence": 0.9930583238601685,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 18.367200000284356,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "друг",
+        "confidence": 0.9903838634490967,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 19.56179999979213,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "любить",
+    "frames": 24,
+    "trackingMs": 117.66666666666667,
+    "words": [
+      "любить"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "любить",
+        "confidence": 0.9670178294181824,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 9.408500000063214,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "любить",
+        "confidence": 0.9699128270149231,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 10.993399999279063,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "любить",
+        "confidence": 0.9722804427146912,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 12.020599999232218,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "любить",
+        "confidence": 0.9640458226203918,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 13.793800000712508,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "любить",
+        "confidence": 0.797712504863739,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 14.543700001013349,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.6462088227272034,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 16.161499999725493,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.5854697823524475,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 17.19070000035572,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.695429265499115,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 18.85299999958079,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "семья",
+        "confidence": 0.7945420145988464,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 20.08639999985462,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "плохой",
+    "frames": 22,
+    "trackingMs": 130.35454545424065,
+    "words": [
+      "плохой"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "плохой",
+        "confidence": 0.936516523361206,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 8.090400000583031,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "плохой",
+        "confidence": 0.9807266592979431,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 9.54239999919082,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "плохой",
+        "confidence": 0.9891554713249207,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 10.030499999629683,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "плохой",
+        "confidence": 0.9889527559280396,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 10.552300000199466,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "плохой",
+        "confidence": 0.9926221370697021,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 13.980600000650156,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "плохой",
+        "confidence": 0.9945666790008545,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 12.193600001410232,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "плохой",
+        "confidence": 0.9962382316589355,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 25.186099999700673,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "плохой",
+        "confidence": 0.9963440299034119,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 28.308400000241818,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "работать",
+    "frames": 21,
+    "trackingMs": 131.25238095215033,
+    "words": [
+      "работать"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "работать",
+        "confidence": 0.998472273349762,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 7.839899999453337,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "работать",
+        "confidence": 0.998607337474823,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 8.701799999471405,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "работать",
+        "confidence": 0.9986227750778198,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 9.477900001002126,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "работать",
+        "confidence": 0.9986366629600525,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 10.10839999980817,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "работать",
+        "confidence": 0.9986039996147156,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 10.82229999883566,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "работать",
+        "confidence": 0.9986178874969482,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 12.672499999098363,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "работать",
+        "confidence": 0.998593270778656,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 13.20540000051551,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "семья",
+    "frames": 18,
+    "trackingMs": 135.1666666670806,
+    "words": [
+      "семья"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "семья",
+        "confidence": 0.7956982254981995,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 8.752399999139016,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "семья",
+        "confidence": 0.8478183150291443,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 10.14500000019325,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "семья",
+        "confidence": 0.8819888234138489,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 11.68369999868446,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "семья",
+        "confidence": 0.8579494953155518,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 13.292399999045301,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "семья",
+        "confidence": 0.8949717879295349,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 14.39600000048813,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "семья",
+        "confidence": 0.8826599717140198,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 15.65639999898849,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "хороший",
+    "frames": 27,
+    "trackingMs": 122.61481481459406,
+    "words": [
+      "хороший"
+    ],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "confidence": 0.7488970756530762,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 10.280799999236478,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "хороший",
+        "confidence": 0.906895637512207,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 14.778900000237627,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хороший",
+        "confidence": 0.9772936701774597,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 12.605199999597971,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хороший",
+        "confidence": 0.9896931052207947,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 13.042200000199955,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хороший",
+        "confidence": 0.9945888519287109,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 14.400300000488642,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хороший",
+        "confidence": 0.9958046078681946,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 16.50599999993574,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хороший",
+        "confidence": 0.9951990246772766,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 17.420600001059938,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хороший",
+        "confidence": 0.9933176040649414,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 18.529799999669194,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хороший",
+        "confidence": 0.9932681918144226,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 20.05770000141638,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хороший",
+        "confidence": 0.9934278130531311,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 21.558700000241515,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "хороший",
+        "confidence": 0.988688051700592,
+        "modelId": "live-v2-gru-aug",
+        "latencyMs": 23.458100000425475,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  }
+]

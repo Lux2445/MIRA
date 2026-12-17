@@ -1,0 +1,5819 @@
+{
+  "members": [
+    "slovo-510-wide-continue-20261110",
+    "slovo-510-wide-regularized-20261110",
+    "slovo-510-wide-regularized-seed137-20261112",
+    "slovo-510-res-tcn-regularized-20261112",
+    "slovo-510-hybrid-regularized-20261112"
+  ],
+  "selection": "validation words >=80%, then mean accuracy, then cross entropy; no test predictions accessed",
+  "best": {
+    "weights": [
+      0.0,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "mirrorWeight": 0,
+    "accuracy": 0.7193727540019601,
+    "wordsAtLeast80": 288,
+    "loss": 1.2856806516647339
+  },
+  "trials": [
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6899705978438418,
+      "wordsAtLeast80": 261,
+      "loss": 1.4719374179840088
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.75
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7049983665468801,
+      "wordsAtLeast80": 267,
+      "loss": 1.3850703239440918
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7128389415223783,
+      "wordsAtLeast80": 278,
+      "loss": 1.3542746305465698
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7020581509310683,
+      "wordsAtLeast80": 272,
+      "loss": 1.354606032371521
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6893172165958837,
+      "wordsAtLeast80": 268,
+      "loss": 1.400620937347412
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7049983665468801,
+      "wordsAtLeast80": 270,
+      "loss": 1.384583830833435
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7131656321463574,
+      "wordsAtLeast80": 277,
+      "loss": 1.327908992767334
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7095720352825874,
+      "wordsAtLeast80": 276,
+      "loss": 1.313659906387329
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.70140476968311,
+      "wordsAtLeast80": 272,
+      "loss": 1.3369073867797852
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7085919634106501,
+      "wordsAtLeast80": 272,
+      "loss": 1.351180911064148
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7079385821626919,
+      "wordsAtLeast80": 274,
+      "loss": 1.3103606700897217
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7053250571708592,
+      "wordsAtLeast80": 279,
+      "loss": 1.3202407360076904
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6961777196994446,
+      "wordsAtLeast80": 267,
+      "loss": 1.353364109992981
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.697484482195361,
+      "wordsAtLeast80": 266,
+      "loss": 1.336073637008667
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6863770009800719,
+      "wordsAtLeast80": 262,
+      "loss": 1.4236226081848145
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7059784384188174,
+      "wordsAtLeast80": 271,
+      "loss": 1.3769036531448364
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7167592290101275,
+      "wordsAtLeast80": 282,
+      "loss": 1.321438193321228
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7144723946422737,
+      "wordsAtLeast80": 281,
+      "loss": 1.3068339824676514
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7056517477948383,
+      "wordsAtLeast80": 274,
+      "loss": 1.328107476234436
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7128389415223783,
+      "wordsAtLeast80": 283,
+      "loss": 1.3211462497711182
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7193727540019601,
+      "wordsAtLeast80": 288,
+      "loss": 1.2856806516647339
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7125122508983992,
+      "wordsAtLeast80": 282,
+      "loss": 1.2920337915420532
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7098987259065664,
+      "wordsAtLeast80": 275,
+      "loss": 1.306363582611084
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7115321790264619,
+      "wordsAtLeast80": 278,
+      "loss": 1.29191255569458
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6984645540672982,
+      "wordsAtLeast80": 264,
+      "loss": 1.3408442735671997
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7049983665468801,
+      "wordsAtLeast80": 266,
+      "loss": 1.3354275226593018
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7121855602744201,
+      "wordsAtLeast80": 280,
+      "loss": 1.295894980430603
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7085919634106501,
+      "wordsAtLeast80": 275,
+      "loss": 1.3028608560562134
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7121855602744201,
+      "wordsAtLeast80": 277,
+      "loss": 1.2983925342559814
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7128389415223783,
+      "wordsAtLeast80": 280,
+      "loss": 1.2838445901870728
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7027115321790265,
+      "wordsAtLeast80": 269,
+      "loss": 1.3158379793167114
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.70140476968311,
+      "wordsAtLeast80": 266,
+      "loss": 1.3258217573165894
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7049983665468801,
+      "wordsAtLeast80": 270,
+      "loss": 1.307999849319458
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7053250571708592,
+      "wordsAtLeast80": 270,
+      "loss": 1.320329189300537
+    },
+    {
+      "weights": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6955243384514864,
+      "wordsAtLeast80": 261,
+      "loss": 1.3690608739852905
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6961777196994446,
+      "wordsAtLeast80": 270,
+      "loss": 1.4374885559082031
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.704671675922901,
+      "wordsAtLeast80": 275,
+      "loss": 1.3678154945373535
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7030382228030055,
+      "wordsAtLeast80": 278,
+      "loss": 1.3501982688903809
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6971577915713819,
+      "wordsAtLeast80": 271,
+      "loss": 1.374796748161316
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7053250571708592,
+      "wordsAtLeast80": 273,
+      "loss": 1.3691444396972656
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7082652727866711,
+      "wordsAtLeast80": 283,
+      "loss": 1.3268507719039917
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7020581509310683,
+      "wordsAtLeast80": 275,
+      "loss": 1.3327996730804443
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6987912446912774,
+      "wordsAtLeast80": 272,
+      "loss": 1.3522050380706787
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.701078079059131,
+      "wordsAtLeast80": 269,
+      "loss": 1.3333940505981445
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6883371447239465,
+      "wordsAtLeast80": 261,
+      "loss": 1.3920083045959473
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7036916040509638,
+      "wordsAtLeast80": 271,
+      "loss": 1.3641959428787231
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7105521071545247,
+      "wordsAtLeast80": 285,
+      "loss": 1.321230173110962
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7066318196667756,
+      "wordsAtLeast80": 278,
+      "loss": 1.3260968923568726
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7108787977785037,
+      "wordsAtLeast80": 281,
+      "loss": 1.323387861251831
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7089186540346292,
+      "wordsAtLeast80": 283,
+      "loss": 1.3062444925308228
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7023848415550473,
+      "wordsAtLeast80": 272,
+      "loss": 1.3372883796691895
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7056517477948383,
+      "wordsAtLeast80": 273,
+      "loss": 1.339723825454712
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7079385821626919,
+      "wordsAtLeast80": 279,
+      "loss": 1.3194762468338013
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.7053250571708592,
+      "wordsAtLeast80": 280,
+      "loss": 1.3296633958816528
+    },
+    {
+      "weights": [
+        0.25,
+        0.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6994446259392355,
+      "wordsAtLeast80": 270,
+      "loss": 1.3660221099853516
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6853969291081345,
+      "wordsAtLeast80": 256,
+      "loss": 1.4591349363327026
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6916040509637373,
+      "wordsAtLeast80": 263,
+      "loss": 1.3974140882492065
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6873570728520092,
+      "wordsAtLeast80": 262,
+      "loss": 1.407449722290039
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6919307415877164,
+      "wordsAtLeast80": 263,
+      "loss": 1.4027092456817627
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6932375040836328,
+      "wordsAtLeast80": 260,
+      "loss": 1.3799680471420288
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.68703038222803,
+      "wordsAtLeast80": 255,
+      "loss": 1.4265530109405518
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6916040509637373,
+      "wordsAtLeast80": 260,
+      "loss": 1.3985954523086548
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.697484482195361,
+      "wordsAtLeast80": 264,
+      "loss": 1.3740485906600952
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6971577915713819,
+      "wordsAtLeast80": 266,
+      "loss": 1.3858222961425781
+    },
+    {
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6935641947076119,
+      "wordsAtLeast80": 261,
+      "loss": 1.4131369590759277
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6648154197974518,
+      "wordsAtLeast80": 240,
+      "loss": 1.5345708131790161
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6729826853969291,
+      "wordsAtLeast80": 246,
+      "loss": 1.4959022998809814
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6706958510290755,
+      "wordsAtLeast80": 246,
+      "loss": 1.5163638591766357
+    },
+    {
+      "weights": [
+        0.75,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.672329304148971,
+      "wordsAtLeast80": 247,
+      "loss": 1.5121290683746338
+    },
+    {
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0,
+      "accuracy": 0.6435805292388108,
+      "wordsAtLeast80": 216,
+      "loss": 1.809493064880371
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6880104540999673,
+      "wordsAtLeast80": 257,
+      "loss": 1.470819115638733
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.75
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7053250571708592,
+      "wordsAtLeast80": 276,
+      "loss": 1.3878060579299927
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7066318196667756,
+      "wordsAtLeast80": 275,
+      "loss": 1.3582215309143066
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7004246978111728,
+      "wordsAtLeast80": 272,
+      "loss": 1.3585349321365356
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6876837634759883,
+      "wordsAtLeast80": 268,
+      "loss": 1.4014478921890259
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7069585102907546,
+      "wordsAtLeast80": 269,
+      "loss": 1.3856685161590576
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7112054884024829,
+      "wordsAtLeast80": 277,
+      "loss": 1.3316519260406494
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7082652727866711,
+      "wordsAtLeast80": 274,
+      "loss": 1.3182657957077026
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7027115321790265,
+      "wordsAtLeast80": 272,
+      "loss": 1.3406158685684204
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7023848415550473,
+      "wordsAtLeast80": 269,
+      "loss": 1.3526434898376465
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7063051290427965,
+      "wordsAtLeast80": 270,
+      "loss": 1.3138961791992188
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.704671675922901,
+      "wordsAtLeast80": 278,
+      "loss": 1.3236488103866577
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6938908853315909,
+      "wordsAtLeast80": 267,
+      "loss": 1.354020357131958
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6955243384514864,
+      "wordsAtLeast80": 266,
+      "loss": 1.33785080909729
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6827834041163019,
+      "wordsAtLeast80": 258,
+      "loss": 1.4199812412261963
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7053250571708592,
+      "wordsAtLeast80": 272,
+      "loss": 1.378210425376892
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.715452466514211,
+      "wordsAtLeast80": 282,
+      "loss": 1.3251125812530518
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7147990852662529,
+      "wordsAtLeast80": 279,
+      "loss": 1.3112003803253174
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7063051290427965,
+      "wordsAtLeast80": 275,
+      "loss": 1.3318592309951782
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7128389415223783,
+      "wordsAtLeast80": 279,
+      "loss": 1.3236299753189087
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7170859196341065,
+      "wordsAtLeast80": 287,
+      "loss": 1.2900060415267944
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7102254165305456,
+      "wordsAtLeast80": 279,
+      "loss": 1.2966688871383667
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7069585102907546,
+      "wordsAtLeast80": 278,
+      "loss": 1.3086360692977905
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7108787977785037,
+      "wordsAtLeast80": 277,
+      "loss": 1.2955273389816284
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6984645540672982,
+      "wordsAtLeast80": 266,
+      "loss": 1.3408987522125244
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7040182946749428,
+      "wordsAtLeast80": 268,
+      "loss": 1.3366544246673584
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7134923227703365,
+      "wordsAtLeast80": 282,
+      "loss": 1.299060344696045
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7121855602744201,
+      "wordsAtLeast80": 278,
+      "loss": 1.3061373233795166
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7105521071545247,
+      "wordsAtLeast80": 280,
+      "loss": 1.3004287481307983
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7108787977785037,
+      "wordsAtLeast80": 281,
+      "loss": 1.2873588800430298
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7017314603070892,
+      "wordsAtLeast80": 271,
+      "loss": 1.3163846731185913
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7023848415550473,
+      "wordsAtLeast80": 265,
+      "loss": 1.3258297443389893
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7059784384188174,
+      "wordsAtLeast80": 270,
+      "loss": 1.309571385383606
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7033649134269846,
+      "wordsAtLeast80": 270,
+      "loss": 1.320122480392456
+    },
+    {
+      "weights": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6935641947076119,
+      "wordsAtLeast80": 253,
+      "loss": 1.3654834032058716
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6935641947076119,
+      "wordsAtLeast80": 265,
+      "loss": 1.437766194343567
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7053250571708592,
+      "wordsAtLeast80": 280,
+      "loss": 1.3712880611419678
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7040182946749428,
+      "wordsAtLeast80": 282,
+      "loss": 1.354444146156311
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6958510290754656,
+      "wordsAtLeast80": 271,
+      "loss": 1.3776191473007202
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7036916040509638,
+      "wordsAtLeast80": 275,
+      "loss": 1.370444893836975
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7089186540346292,
+      "wordsAtLeast80": 286,
+      "loss": 1.330588698387146
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7036916040509638,
+      "wordsAtLeast80": 281,
+      "loss": 1.3366810083389282
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7000980071871937,
+      "wordsAtLeast80": 275,
+      "loss": 1.353092908859253
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7020581509310683,
+      "wordsAtLeast80": 275,
+      "loss": 1.3359745740890503
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6889905259719046,
+      "wordsAtLeast80": 259,
+      "loss": 1.3896270990371704
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.704671675922901,
+      "wordsAtLeast80": 273,
+      "loss": 1.3659019470214844
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7092453446586083,
+      "wordsAtLeast80": 287,
+      "loss": 1.3249694108963013
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7072852009147338,
+      "wordsAtLeast80": 277,
+      "loss": 1.3300542831420898
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7095720352825874,
+      "wordsAtLeast80": 285,
+      "loss": 1.325510025024414
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7105521071545247,
+      "wordsAtLeast80": 283,
+      "loss": 1.3099980354309082
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7017314603070892,
+      "wordsAtLeast80": 278,
+      "loss": 1.3376786708831787
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.704671675922901,
+      "wordsAtLeast80": 276,
+      "loss": 1.3405871391296387
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.7076118915387128,
+      "wordsAtLeast80": 280,
+      "loss": 1.3219496011734009
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.704671675922901,
+      "wordsAtLeast80": 278,
+      "loss": 1.3301218748092651
+    },
+    {
+      "weights": [
+        0.25,
+        0.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6978111728193401,
+      "wordsAtLeast80": 267,
+      "loss": 1.3639142513275146
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.68343678536426,
+      "wordsAtLeast80": 255,
+      "loss": 1.4582107067108154
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6929108134596537,
+      "wordsAtLeast80": 266,
+      "loss": 1.3998183012008667
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6873570728520092,
+      "wordsAtLeast80": 256,
+      "loss": 1.4092378616333008
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6916040509637373,
+      "wordsAtLeast80": 260,
+      "loss": 1.4025328159332275
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6922574322116956,
+      "wordsAtLeast80": 257,
+      "loss": 1.3819646835327148
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.690297288467821,
+      "wordsAtLeast80": 258,
+      "loss": 1.4233266115188599
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6935641947076119,
+      "wordsAtLeast80": 262,
+      "loss": 1.3988573551177979
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6965044103234237,
+      "wordsAtLeast80": 265,
+      "loss": 1.3762264251708984
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6968311009474029,
+      "wordsAtLeast80": 269,
+      "loss": 1.3853543996810913
+    },
+    {
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6929108134596537,
+      "wordsAtLeast80": 259,
+      "loss": 1.4107483625411987
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6677556354132637,
+      "wordsAtLeast80": 242,
+      "loss": 1.5301573276519775
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.672329304148971,
+      "wordsAtLeast80": 244,
+      "loss": 1.4940084218978882
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.67265599477295,
+      "wordsAtLeast80": 242,
+      "loss": 1.5103954076766968
+    },
+    {
+      "weights": [
+        0.75,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.67265599477295,
+      "wordsAtLeast80": 242,
+      "loss": 1.5072944164276123
+    },
+    {
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.25,
+      "accuracy": 0.6448872917347273,
+      "wordsAtLeast80": 217,
+      "loss": 1.7848176956176758
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6824567134923227,
+      "wordsAtLeast80": 255,
+      "loss": 1.4803634881973267
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.25,
+        0.75
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6997713165632147,
+      "wordsAtLeast80": 270,
+      "loss": 1.398480772972107
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.70140476968311,
+      "wordsAtLeast80": 270,
+      "loss": 1.369706153869629
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.75,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6955243384514864,
+      "wordsAtLeast80": 269,
+      "loss": 1.370718240737915
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6853969291081345,
+      "wordsAtLeast80": 263,
+      "loss": 1.4142040014266968
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7027115321790265,
+      "wordsAtLeast80": 268,
+      "loss": 1.3944694995880127
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7056517477948383,
+      "wordsAtLeast80": 274,
+      "loss": 1.3417506217956543
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7063051290427965,
+      "wordsAtLeast80": 277,
+      "loss": 1.3293044567108154
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.25,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.701078079059131,
+      "wordsAtLeast80": 275,
+      "loss": 1.3525946140289307
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6968311009474029,
+      "wordsAtLeast80": 263,
+      "loss": 1.3614178895950317
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7017314603070892,
+      "wordsAtLeast80": 272,
+      "loss": 1.3238285779953003
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.5,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6978111728193401,
+      "wordsAtLeast80": 272,
+      "loss": 1.3346480131149292
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6873570728520092,
+      "wordsAtLeast80": 260,
+      "loss": 1.3626855611801147
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        0.75,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6929108134596537,
+      "wordsAtLeast80": 266,
+      "loss": 1.347716212272644
+    },
+    {
+      "weights": [
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6765762822606991,
+      "wordsAtLeast80": 251,
+      "loss": 1.4282166957855225
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7004246978111728,
+      "wordsAtLeast80": 269,
+      "loss": 1.3877735137939453
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7076118915387128,
+      "wordsAtLeast80": 273,
+      "loss": 1.3355910778045654
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7108787977785037,
+      "wordsAtLeast80": 276,
+      "loss": 1.3224520683288574
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7040182946749428,
+      "wordsAtLeast80": 274,
+      "loss": 1.3441462516784668
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7053250571708592,
+      "wordsAtLeast80": 269,
+      "loss": 1.3330116271972656
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7131656321463574,
+      "wordsAtLeast80": 281,
+      "loss": 1.3003101348876953
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7082652727866711,
+      "wordsAtLeast80": 277,
+      "loss": 1.308131217956543
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7059784384188174,
+      "wordsAtLeast80": 274,
+      "loss": 1.3179336786270142
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7076118915387128,
+      "wordsAtLeast80": 275,
+      "loss": 1.3059122562408447
+    },
+    {
+      "weights": [
+        0.0,
+        0.25,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6938908853315909,
+      "wordsAtLeast80": 265,
+      "loss": 1.3499221801757812
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6987912446912774,
+      "wordsAtLeast80": 266,
+      "loss": 1.3460848331451416
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7089186540346292,
+      "wordsAtLeast80": 281,
+      "loss": 1.309358835220337
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7105521071545247,
+      "wordsAtLeast80": 278,
+      "loss": 1.3176029920578003
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7072852009147338,
+      "wordsAtLeast80": 279,
+      "loss": 1.3098803758621216
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7085919634106501,
+      "wordsAtLeast80": 281,
+      "loss": 1.2979284524917603
+    },
+    {
+      "weights": [
+        0.0,
+        0.5,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7004246978111728,
+      "wordsAtLeast80": 269,
+      "loss": 1.3257032632827759
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6987912446912774,
+      "wordsAtLeast80": 266,
+      "loss": 1.3350985050201416
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7036916040509638,
+      "wordsAtLeast80": 269,
+      "loss": 1.3200715780258179
+    },
+    {
+      "weights": [
+        0.0,
+        0.75,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6981378634433192,
+      "wordsAtLeast80": 270,
+      "loss": 1.3295661211013794
+    },
+    {
+      "weights": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6932375040836328,
+      "wordsAtLeast80": 255,
+      "loss": 1.3746938705444336
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.0,
+        0.75
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6942175759555701,
+      "wordsAtLeast80": 262,
+      "loss": 1.4470930099487305
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.25,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6997713165632147,
+      "wordsAtLeast80": 276,
+      "loss": 1.3820902109146118
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.5,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.70140476968311,
+      "wordsAtLeast80": 277,
+      "loss": 1.3661987781524658
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.0,
+        0.75,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6912773603397583,
+      "wordsAtLeast80": 265,
+      "loss": 1.390500545501709
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6997713165632147,
+      "wordsAtLeast80": 272,
+      "loss": 1.3791563510894775
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7059784384188174,
+      "wordsAtLeast80": 285,
+      "loss": 1.3408093452453613
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.25,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7033649134269846,
+      "wordsAtLeast80": 282,
+      "loss": 1.3482909202575684
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6951976478275074,
+      "wordsAtLeast80": 267,
+      "loss": 1.361588478088379
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.5,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6978111728193401,
+      "wordsAtLeast80": 274,
+      "loss": 1.3461757898330688
+    },
+    {
+      "weights": [
+        0.25,
+        0.0,
+        0.75,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6853969291081345,
+      "wordsAtLeast80": 256,
+      "loss": 1.3977066278457642
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7049983665468801,
+      "wordsAtLeast80": 271,
+      "loss": 1.3752297163009644
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7043449852989219,
+      "wordsAtLeast80": 284,
+      "loss": 1.335408091545105
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7072852009147338,
+      "wordsAtLeast80": 278,
+      "loss": 1.3418254852294922
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7079385821626919,
+      "wordsAtLeast80": 283,
+      "loss": 1.334586262702942
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7098987259065664,
+      "wordsAtLeast80": 283,
+      "loss": 1.320570945739746
+    },
+    {
+      "weights": [
+        0.25,
+        0.25,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6997713165632147,
+      "wordsAtLeast80": 278,
+      "loss": 1.3464891910552979
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7017314603070892,
+      "wordsAtLeast80": 272,
+      "loss": 1.3495382070541382
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7069585102907546,
+      "wordsAtLeast80": 278,
+      "loss": 1.332389235496521
+    },
+    {
+      "weights": [
+        0.25,
+        0.5,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.7027115321790265,
+      "wordsAtLeast80": 276,
+      "loss": 1.33920156955719
+    },
+    {
+      "weights": [
+        0.25,
+        0.75,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6948709572035282,
+      "wordsAtLeast80": 264,
+      "loss": 1.3725392818450928
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6798431885004901,
+      "wordsAtLeast80": 250,
+      "loss": 1.467333436012268
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.25,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6880104540999673,
+      "wordsAtLeast80": 258,
+      "loss": 1.410728931427002
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.0,
+        0.5,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6853969291081345,
+      "wordsAtLeast80": 254,
+      "loss": 1.4215975999832153
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.690297288467821,
+      "wordsAtLeast80": 259,
+      "loss": 1.411095142364502
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.25,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6899705978438418,
+      "wordsAtLeast80": 257,
+      "loss": 1.3926758766174316
+    },
+    {
+      "weights": [
+        0.5,
+        0.0,
+        0.5,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.683110094740281,
+      "wordsAtLeast80": 255,
+      "loss": 1.431411862373352
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6922574322116956,
+      "wordsAtLeast80": 257,
+      "loss": 1.4078888893127441
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6916040509637373,
+      "wordsAtLeast80": 258,
+      "loss": 1.3871458768844604
+    },
+    {
+      "weights": [
+        0.5,
+        0.25,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6922574322116956,
+      "wordsAtLeast80": 264,
+      "loss": 1.3942911624908447
+    },
+    {
+      "weights": [
+        0.5,
+        0.5,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6886638353479255,
+      "wordsAtLeast80": 253,
+      "loss": 1.4193081855773926
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.0,
+        0.25
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6615485135576609,
+      "wordsAtLeast80": 235,
+      "loss": 1.538655400276184
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.0,
+        0.25,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6687357072852009,
+      "wordsAtLeast80": 243,
+      "loss": 1.5050983428955078
+    },
+    {
+      "weights": [
+        0.75,
+        0.0,
+        0.25,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6661221822933682,
+      "wordsAtLeast80": 235,
+      "loss": 1.5182914733886719
+    },
+    {
+      "weights": [
+        0.75,
+        0.25,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.66546880104541,
+      "wordsAtLeast80": 236,
+      "loss": 1.5155913829803467
+    },
+    {
+      "weights": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mirrorWeight": 0.5,
+      "accuracy": 0.6380267886311662,
+      "wordsAtLeast80": 213,
+      "loss": 1.789430022239685
+    }
+  ],
+  "samples": 3061,
+  "classes": 510,
+  "words": [
+    {
+      "word": "\u0432\u043e\u0434\u0430",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0434\u0430",
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u043e\u043c",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u0440\u0443\u0433",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043b\u044e\u0431\u0438\u0442\u044c",
+      "samples": 8,
+      "correct": 3,
+      "accuracy": 0.375
+    },
+    {
+      "word": "\u043f\u043b\u043e\u0445\u043e\u0439",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0440\u0430\u0431\u043e\u0442\u0430\u0442\u044c",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0441\u0435\u043c\u044c\u044f",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0445\u043e\u0440\u043e\u0448\u0438\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u0435\u043b\u044b\u0439",
+      "samples": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u043f\u044f\u0442\u043d\u0438\u0446\u0430",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u0440\u044b\u0431\u0430",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0443\u043b\u0438\u0446\u0430",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0432\u0440\u0435\u043c\u044f",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0437\u0438\u043c\u0430",
+      "samples": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u043f\u043e\u043d\u0435\u0434\u0435\u043b\u044c\u043d\u0438\u043a",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0437\u043d\u0430\u0442\u044c",
+      "samples": 6,
+      "correct": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "word": "\u0431\u043e\u043b\u044c\u0448\u043e\u0439",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0432\u0435\u0441\u043d\u0430",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0447\u0430\u0441\u0442\u043b\u0438\u0432\u044b\u0439",
+      "samples": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u043c\u043e\u0439",
+      "samples": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "word": "\u0441\u0442\u043e\u044f\u0442\u044c",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0442\u0432\u043e\u0439",
+      "samples": 6,
+      "correct": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "word": "\u0435\u0434\u0430",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0441\u0435\u0441\u0442\u0440\u0430",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0433\u043e\u0432\u043e\u0440\u0438\u0442\u044c",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043a\u043d\u0438\u0433\u0430",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043f\u0438\u0441\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0434\u043e\u0431\u0440\u044b\u0439",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0435\u0441\u0442\u044c",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u0440\u0435\u0431\u0451\u043d\u043e\u043a",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u044b",
+      "samples": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "word": "\u0447\u0438\u0442\u0430\u0442\u044c",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0447\u0435\u0440\u043d\u044b\u0439",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u0430\u0433\u0430\u0437\u0438\u043d",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u043e\u0447\u0435\u043c\u0443",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043e\u0441\u0435\u043d\u044c",
+      "samples": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "word": "\u0434\u0435\u043d\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043c\u0430\u043b\u0435\u043d\u044c\u043a\u0438\u0439",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0443\u0442\u0440\u043e",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u0441\u0435\u0433\u043e\u0434\u043d\u044f",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0441\u043b\u0443\u0448\u0430\u0442\u044c",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0433\u043e\u0434",
+      "samples": 8,
+      "correct": 5,
+      "accuracy": 0.625
+    },
+    {
+      "word": "\u0434\u0435\u043d\u044c\u0433\u0438",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u0437\u043b\u043e\u0439",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0441\u0440\u0435\u0434\u0430",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0445\u043e\u0440\u043e\u0448\u043e",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u0435\u0447\u0435\u0440",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043a\u0440\u0430\u0441\u043d\u044b\u0439",
+      "samples": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u041f\u043e\u043a\u0430",
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u0447\u0435\u0440\u0430",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u041f\u0440\u0438\u0432\u0435\u0442!",
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u043e\u0441\u043a\u0440\u0435\u0441\u0435\u043d\u044c\u0435",
+      "samples": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u0433\u0440\u0443\u0441\u0442\u043d\u044b\u0439",
+      "samples": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0442\u044b",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u0445\u043b\u0435\u0431",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u043e\u0447\u044c",
+      "samples": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    {
+      "word": "\u0433\u043e\u0440\u043e\u0434",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0447\u0435\u0442\u0432\u0435\u0440\u0433",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u0441\u0438\u043d\u0438\u0439",
+      "samples": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u0438\u0434\u0442\u0438",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0442\u0430\u0440\u044b\u0439",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0435\u0434\u0435\u043b\u044f",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043a\u043e\u0433\u0434\u0430",
+      "samples": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u0431\u0440\u0430\u0442",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043d\u043e\u0432\u044b\u0439",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u0447\u0435\u043b\u043e\u0432\u0435\u043a",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0438\u0442\u044c",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u043c\u0435\u0441\u044f\u0446",
+      "samples": 8,
+      "correct": 5,
+      "accuracy": 0.625
+    },
+    {
+      "word": "\u0432\u0442\u043e\u0440\u043d\u0438\u043a",
+      "samples": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "word": "\u0437\u0430\u0432\u0442\u0440\u0430",
+      "samples": 8,
+      "correct": 1,
+      "accuracy": 0.125
+    },
+    {
+      "word": "\u0448\u043a\u043e\u043b\u0430",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043b\u0435\u0442\u043e",
+      "samples": 8,
+      "correct": 5,
+      "accuracy": 0.625
+    },
+    {
+      "word": "\u043a\u0440\u0430\u0441\u0438\u0432\u044b\u0439",
+      "samples": 8,
+      "correct": 5,
+      "accuracy": 0.625
+    },
+    {
+      "word": "\u0441\u0443\u0431\u0431\u043e\u0442\u0430",
+      "samples": 7,
+      "correct": 2,
+      "accuracy": 0.2857142857142857
+    },
+    {
+      "word": "\u0447\u0442\u043e",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u043d\u0435\u0434\u043e\u0432\u043e\u043b\u044c\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0437\u0430\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0441\u043c\u0435\u043b\u043e\u0441\u0442\u044c",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0442\u0438\u0433\u0440",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0434\u0435\u0432\u044f\u0442\u044c",
+      "samples": 4,
+      "correct": 2,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0432\u0435\u0447\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0430\u043a\u0442\u0438\u0432\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u0442\u044b\u0441\u044f\u0447\u0430",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u0440\u0430\u043d\u043e",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u041f\u0440\u043e\u0449\u0430\u043d\u0438\u0435",
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043a\u043e\u0440\u0438\u0447\u043d\u0435\u0432\u044b\u0439",
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043e\u0441\u0442\u0440\u044b\u0439",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u043f\u043e\u043b\u043e\u0436\u0438\u0442\u044c",
+      "samples": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0437\u0430\u0442\u044f\u0433\u0438\u0432\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u0432\u043e\u0441\u0442\u043e\u043a",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u044f\u0442\u0435\u043b",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u0438\u043b\u0435\u0442",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043f\u0440\u0435\u0434\u044b\u0434\u0443\u0449\u0438\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u0435\u0434\u043b\u0435\u043d\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043e\u0442\u0435\u0446",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043b\u0435\u0447\u044c",
+      "samples": 4,
+      "correct": 1,
+      "accuracy": 0.25
+    },
+    {
+      "word": "\u043f\u043e\u0442\u0440\u044f\u0441\u0430\u044e\u0449\u0438\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0438\u0441\u043a\u0430\u0442\u044c",
+      "samples": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    {
+      "word": "\u043e\u043b\u0435\u043d\u044c",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u0435\u0441\u0435\u043b\u0438\u0442\u044c\u0441\u044f",
+      "samples": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    {
+      "word": "\u043e\u0442\u043d\u043e\u0448\u0435\u043d\u0438\u0435",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u043e\u044f\u0442\u044c\u0441\u044f",
+      "samples": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0432\u0435\u0440\u043d\u044b\u0439",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u0432\u0438\u043b\u044f\u0442\u044c",
+      "samples": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u043f\u043e\u0442\u043e\u043c",
+      "samples": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "word": "\u0436\u0435\u043d\u0430",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0440\u0430\u0437\u043b\u0438\u0447\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u043f\u043e\u0441\u0442\u0435\u043f\u0435\u043d\u043d\u043e",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0440\u043e\u043d\u044b\u0440\u0430",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043a\u0440\u043e\u043a\u043e\u0434\u0438\u043b",
+      "samples": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0441\u0447\u0430\u0441\u0442\u044c\u0435",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0446\u0432\u0435\u0442\u0430",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0434\u0432\u0430\u0434\u0446\u0430\u0442\u044c",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u0441\u043f\u043e\u0441\u043e\u0431",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u043d\u0435\u0432\u043e\u0437\u043c\u043e\u0436\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0435\u0447\u0430\u043b\u044c",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043f\u0440\u043e\u0434\u0430\u0442\u044c",
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0435\u0432\u0435\u0440\u0438\u0435",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0441\u0443\u043c\u043a\u0430",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0441\u043e\u043b\u043d\u0446\u0435",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043d\u0435\u0436\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0447\u0438\u0441\u0442\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0434\u0435\u0441\u044f\u0442\u044b\u0439",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0434\u043e\u043c\u0438\u043d\u0438\u0440\u0443\u044e\u0449\u0438\u0439",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u043e\u043b\u043e\u0434\u043e\u0439",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u043e\u0431\u043d\u0438\u043c\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0431\u044b\u0441\u0442\u0440\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043d\u0435\u043f\u0440\u0438\u044f\u0442\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0443\u0433\u0440\u044e\u043c\u044b\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u043e\u0447\u0443\u0432\u0441\u0442\u0432\u0438\u0435",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0443\u0436\u0434\u0430\u0442\u044c\u0441\u044f",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u043e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0440\u043e\u0437\u043e\u0432\u044b\u0439",
+      "samples": 6,
+      "correct": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "word": "\u0434\u043e",
+      "samples": 8,
+      "correct": 2,
+      "accuracy": 0.25
+    },
+    {
+      "word": "\u0434\u0435\u043a\u0430\u0431\u0440\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043c\u044b\u0448\u044c",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u0435\u0441\u043f\u043e\u043a\u043e\u044f\u0449\u0438\u0439",
+      "samples": 6,
+      "correct": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "word": "\u0434\u0438\u043d\u043e\u0437\u0430\u0432\u0440",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0435\u0440\u0432\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0435\u043c\u043d\u043e\u0433\u043e",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u0442\u0440\u0438\u0434\u0446\u0430\u0442\u044c",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u0436\u0430\u0440\u043a\u0438\u0439",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u0430\u0434\u0430\u043f\u0442\u0438\u0432\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "word": "\u0441\u043c\u0435\u044f\u0442\u044c\u0441\u044f",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0442\u0440\u0443\u0441\u043b\u0438\u0432\u043e",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0441\u0442\u0440\u0430\u0448\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043f\u043e\u0434\u043e\u0437\u0440\u0435\u0432\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u0440\u044e\u0437\u0436\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043c\u043e\u0442\u0438\u0432\u0438\u0440\u043e\u0432\u0430\u0442\u044c",
+      "samples": 6,
+      "correct": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "word": "\u0441\u0432\u0438\u043d\u044c\u044f",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u043f\u0440\u043e\u0437\u0440\u0430\u0447\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0440\u043e\u0434\u043e\u043b\u0436\u0438\u0442\u044c",
+      "samples": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0440\u0430\u0437\u043e\u0447\u0430\u0440\u043e\u0432\u0430\u043d\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "word": "\u0436\u0435\u043b\u0430\u0442\u044c",
+      "samples": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u043c\u0443\u0436\u0447\u0438\u043d\u0430",
+      "samples": 8,
+      "correct": 5,
+      "accuracy": 0.625
+    },
+    {
+      "word": "\u0441\u0430\u043c\u043e\u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u0435\u043b\u044c\u0444\u0438\u043d",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0434\u0435\u0441\u044f\u0442\u044c",
+      "samples": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u043c\u043e\u0447\u044c",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0441\u0430\u043c\u043e\u0432\u043e\u0441\u043f\u0440\u0438\u044f\u0442\u0438\u0435",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u043e\u043c\u0435\u0441\u044c",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043a\u043b\u044e\u0447",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u044e\u0433",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0434\u0435\u0440\u0436\u0430\u0442\u044c",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0434\u043e\u0432\u043e\u043b\u044c\u0441\u0442\u0432\u043e",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0437\u0430\u043d\u044f\u0442\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0431\u0443\u043c\u0430\u0433\u0430",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u043c\u0435\u0441\u0442\u043e",
+      "samples": 5,
+      "correct": 1,
+      "accuracy": 0.2
+    },
+    {
+      "word": "\u0436\u0435\u043d\u0449\u0438\u043d\u0430",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0441\u0443\u043c\u0430\u0442\u043e\u0445\u0430",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0433\u043e\u0440\u0435",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0442\u0451\u043f\u043b\u044b\u0439",
+      "samples": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u043f\u043b\u0430\u0442\u0438\u0442\u044c",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u0435\u0436\u0435\u0434\u043d\u0435\u0432\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0435\u0436\u0438\u043a",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0442\u0435\u0440\u043f\u0435\u0442\u044c",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u043b\u0430\u0433\u043e\u043f\u043e\u043b\u0443\u0447\u0438\u0435",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u044f\u0442\u043d\u0430\u0434\u0446\u0430\u0442\u044c",
+      "samples": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u043a\u043e\u0442\u043e\u0440\u044b\u0439",
+      "samples": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u0443\u0434\u0443\u0449\u0435\u0435",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043a\u0430\u043b\u0435\u043d\u0434\u0430\u0440\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0442\u0440\u0430\u0441\u0442\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u043f\u0440\u043e\u0441\u0438\u0442\u044c",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u043d\u0435\u043e\u0431\u0445\u043e\u0434\u0438\u043c\u044b\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0432\u043b\u044e\u0431\u0438\u0442\u044c\u0441\u044f",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0430\u0432\u0433\u0443\u0441\u0442",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043b\u043e\u0433\u0438\u0447\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0430\u0432\u043b\u0438\u043d",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043e\u0441\u0442\u0430\u0442\u044c\u0441\u044f",
+      "samples": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u0432\u0435\u0440\u0445",
+      "samples": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u0447\u0435\u0442\u0432\u0435\u0440\u0442\u044b\u0439",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043e\u0448\u0430\u0440\u0430\u0448\u0435\u043d\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u043e\u0436\u0430\u043b\u0435\u0442\u044c",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u043a\u0443\u0441\u043e\u043a",
+      "samples": 4,
+      "correct": 2,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u043a\u043b\u044e\u0432",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0430\u043c\u043e\u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u043e\u043b\u0436\u0435\u043d",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043f\u043e\u043b\u0443\u0447\u0438\u0442\u044c",
+      "samples": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u0433\u043d\u043e\u0432\u0435\u043d\u0438\u0435",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0431\u0435\u0436\u0435\u0432\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0440\u0430\u043d\u043d\u0438\u0439",
+      "samples": 2,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0432\u0435\u0440\u0438\u0442\u044c",
+      "samples": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "word": "\u0432\u044b\u0441\u043e\u043a\u043e\u043c\u0435\u0440\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "word": "\u0440\u044b\u0434\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0440\u0438\u044f\u0442\u043d\u044b\u0439",
+      "samples": 4,
+      "correct": 1,
+      "accuracy": 0.25
+    },
+    {
+      "word": "\u0440\u043e\u0442",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u043e\u0441\u0435\u043b",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u043e\u0441\u0435\u043c\u043d\u0430\u0434\u0446\u0430\u0442\u044c",
+      "samples": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u043b\u0435\u043d\u043d\u043e\u0441\u0442\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0441\u0438\u043b\u044c\u043d\u044b\u0439",
+      "samples": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u043e\u0447\u0435\u043d\u044c",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0430\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043e\u0445\u043e\u0442\u043d\u043e",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043f\u0440\u0435\u0437\u0440\u0435\u043d\u0438\u0435",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043f\u0443\u0442\u0435\u0448\u0435\u0441\u0442\u0432\u0438\u0435",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0440\u0430\u0441\u0441\u043b\u0430\u0431\u043b\u0435\u043d\u0438\u0435",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u0446\u0432\u0435\u0442",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u043e\u0431\u044a\u0435\u043a\u0442\u0438\u0432\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u043e\u0432\u0435\u0440\u0445\u043d\u043e\u0441\u0442\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0441\u0432\u0435\u0440\u0445\u0443",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u0430\u043c\u0431\u0438\u0446\u0438\u043e\u0437\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0436\u0438\u0440\u0430\u0444",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0442\u043e\u0439\u043a\u043e\u0441\u0442\u044c",
+      "samples": 8,
+      "correct": 5,
+      "accuracy": 0.625
+    },
+    {
+      "word": "\u0433\u043e\u043b\u043e\u0434",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0442\u043e\u0433\u0434\u0430",
+      "samples": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0440\u0430\u0433\u043c\u0430\u0442\u0438\u0447\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u043b\u0430\u043a\u0430\u0442\u044c",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043e\u0440\u0435\u043b",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0438\u0440",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u043e\u043b\u0437\u0430\u043d\u044c\u0435",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u043f\u044f\u0442\u044c\u0441\u043e\u0442",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0430\u043c\u043e\u0430\u043d\u0430\u043b\u0438\u0437",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0440\u0435\u0434\u043a\u043e",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0442\u043e\u0440\u043e\u043d\u0430",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0430\u0440\u043a\u0430\u0437\u043c",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0438\u043d\u0438\u0446\u0438\u0430\u0442\u0438\u0432\u0430",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043b\u043e\u0448\u0430\u0434\u044c",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0435\u0440\u0435\u0432\u043e\u0434\u0438\u0442\u044c",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u0437\u0432\u0435\u0440\u044c",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0434\u0435\u0448\u0451\u0432\u044b\u0439",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u0432\u043e\u0437\u0431\u0443\u0436\u0434\u0435\u043d\u0438\u0435",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043b\u0435\u0432\u044b\u0439",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0440\u0430\u0441\u043f\u0440\u0435\u0434\u0435\u043b\u044f\u0442\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0434\u0432\u0430\u0436\u0434\u044b",
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0440\u044b\u0447\u0430\u0442\u044c",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0431\u0435\u0433\u0435\u043c\u043e\u0442",
+      "samples": 8,
+      "correct": 5,
+      "accuracy": 0.625
+    },
+    {
+      "word": "\u0441\u043a\u043e\u0440\u0431\u0435\u0442\u044c",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0443\u0436\u0435",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u0435\u043b\u043a\u0430",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u043e\u043b\u044c",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u0441\u043a\u0440\u043e\u043c\u043d\u044b\u0439",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0440\u0430\u043d\u0435\u0435",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u043c\u0435\u0448\u043d\u043e\u0439",
+      "samples": 8,
+      "correct": 1,
+      "accuracy": 0.125
+    },
+    {
+      "word": "\u0448\u0435\u0441\u0442\u043e\u0439",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u043e\u0441\u043e\u0431\u0435\u043d\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0447\u0430\u0441",
+      "samples": 7,
+      "correct": 2,
+      "accuracy": 0.2857142857142857
+    },
+    {
+      "word": "\u043a\u0440\u044b\u043b\u043e",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0430\u0433\u0440\u0435\u0441\u0441\u0438\u0432\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0432\u0435\u0440\u0431\u043b\u044e\u0434",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u043e\u043c\u043d\u0435\u043d\u0438\u0435",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043e\u0448\u0435\u043b\u043e\u043c\u0438\u0442\u044c",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0437\u0430\u0431\u043e\u0442\u0430",
+      "samples": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u0447\u0443\u0434\u0435\u0441\u043d\u044b\u0439",
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u043e\u0432\u0435\u0440\u044f\u0442\u044c",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u043a\u043e\u0440\u043e\u0432\u0430",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u043e\u0441\u0445\u0438\u0449\u0430\u0442\u044c\u0441\u044f",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u043e\u0431\u0435\u0441\u043f\u043e\u043a\u043e\u0435\u043d\u043d\u044b\u0439",
+      "samples": 4,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0434\u043e\u0432\u043e\u043b\u044c\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u0441\u043b\u0430\u0431\u043e\u0441\u0442\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043e\u0442\u0432\u0440\u0430\u0449\u0435\u043d\u0438\u0435",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0440\u0430\u0441\u0441\u0435\u044f\u043d\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0434\u0432\u0435\u043d\u0430\u0434\u0446\u0430\u0442\u044c",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0434\u043e\u0431\u0440\u043e\u0442\u0430",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043e\u0448\u0438\u0431\u043a\u0430",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0438\u0437\u043c\u043e\u0436\u0434\u0435\u043d\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0448\u0435\u0441\u0442\u043d\u0430\u0434\u0446\u0430\u0442\u044c",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0437\u043b\u043e",
+      "samples": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0433\u043e\u043b\u043e\u0441",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0431\u043e\u043b\u044c\u0448\u0435",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u0431\u044b\u0432\u0448\u0438\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0433\u043e\u043b\u043e\u0434\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 1,
+      "accuracy": 0.2
+    },
+    {
+      "word": "\u043e\u0431\u0435\u0441\u043f\u043e\u043a\u043e\u0435\u043d",
+      "samples": 3,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u043c\u0438\u043b\u0435\u043d\u044c\u043a\u0438\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0434\u043e\u0431\u0440\u043e\u043f\u043e\u0440\u044f\u0434\u043e\u0447\u043d\u043e\u0441\u0442\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0447\u0430\u0441\u044b",
+      "samples": 8,
+      "correct": 5,
+      "accuracy": 0.625
+    },
+    {
+      "word": "\u043f\u0435\u0440\u0435\u0434",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0436\u0430\u043b\u043e\u0441\u0442\u044c",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u0442\u043e\u0440\u0436\u0435\u0441\u0442\u0432\u0435\u043d\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u0435\u0447\u043d\u043e\u0441\u0442\u044c",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u0434\u0438\u0441\u0442\u0440\u0435\u0441\u0441",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u0441\u0442\u0440\u0430\u0434\u0430\u043d\u0438\u0435",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u0436\u0430\u0436\u0434\u0443\u0449\u0438\u0439",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043b\u0435\u0436\u0430\u0442\u044c",
+      "samples": 6,
+      "correct": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "word": "\u0432\u0434\u043e\u0445\u043d\u043e\u0432\u043b\u044f\u0442\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043e\u043a\u0442\u044f\u0431\u0440\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0430\u0441",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0448\u0443\u0442\u0438\u0442\u044c",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u0447\u0430\u0441\u0442\u044c",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u043b\u044f\u0433\u0443\u0448\u043a\u0430",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043a\u0443\u0440\u0438\u0446\u0430",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043f\u043e\u0441\u043b\u0435",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043e\u0441\u0442\u043e\u0440\u043e\u0436\u043d\u044b\u0439",
+      "samples": 7,
+      "correct": 2,
+      "accuracy": 0.2857142857142857
+    },
+    {
+      "word": "\u043c\u0435\u0434\u0432\u0435\u0434\u044c",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0448\u0435\u0441\u0442\u044c\u0434\u0435\u0441\u044f\u0442",
+      "samples": 7,
+      "correct": 2,
+      "accuracy": 0.2857142857142857
+    },
+    {
+      "word": "\u043d\u0430\u0437\u0430\u0434",
+      "samples": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "word": "\u043a\u0430\u043d\u0443\u043d",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043b\u0438\u0446\u0435\u043c\u0435\u0440\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043e\u0431\u0435\u0449\u0430\u0442\u044c",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u043e\u043b\u043a",
+      "samples": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    {
+      "word": "\u0430\u0434\u0430\u043f\u0442\u0438\u0432\u043d\u043e\u0441\u0442\u044c",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0443\u0432\u0435\u0440\u0435\u043d",
+      "samples": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u0435\u0432\u044f\u043d\u043e\u0441\u0442\u043e",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0436\u0434\u0430\u0442\u044c",
+      "samples": 8,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0441\u0432\u0435\u0442",
+      "samples": 5,
+      "correct": 1,
+      "accuracy": 0.2
+    },
+    {
+      "word": "\u043e\u0442\u043a\u043b\u0430\u0434\u044b\u0432\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u043a\u0430\u0440\u0442\u0438\u043d\u0430",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0435\u0441\u043b\u0438",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u0443\u0440\u0430\u0448\u043a\u0438",
+      "samples": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0432\u043e\u0434\u043e\u043f\u043b\u0430\u0432\u0430\u044e\u0449\u0435\u0435",
+      "samples": 8,
+      "correct": 7,
+      "accuracy": 0.875
+    },
+    {
+      "word": "\u0432\u043b\u044e\u0431\u043b\u0435\u043d\u043d\u044b\u0439",
+      "samples": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u0432\u0435\u0441\u0451\u043b\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0433\u0435\u043d\u0438\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043f\u0440\u0438\u0447\u0438\u043d\u0430",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u043c\u0438\u0440\u0438\u0442\u044c\u0441\u044f",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043e\u0434\u0435\u0436\u0434\u0430",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043c\u0435\u0436\u0434\u0443",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u043f\u043e\u043a\u0430\u044f\u043d\u0438\u0435",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u043d\u0430\u043b\u043e\u0433",
+      "samples": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u043d\u0430\u0447\u0438\u043d\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u043f\u0440\u043e\u0434\u043e\u043b\u0436\u0438\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u044c",
+      "samples": 4,
+      "correct": 1,
+      "accuracy": 0.25
+    },
+    {
+      "word": "\u0438\u0445",
+      "samples": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u043f\u043e\u0434",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u0438\u043b\u043e\u0441\u0435\u0440\u0434\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "word": "\u043c\u0443\u0436",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0442\u043e\u0442",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u0437\u043e\u043e\u043f\u0430\u0440\u043a",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0430\u0432\u0441\u0435\u0433\u0434\u0430",
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u043e\u0434\u0430\u0432\u043b\u0435\u043d\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0440\u0430\u0437\u044a\u044f\u0440\u0435\u043d\u043d\u044b\u0439",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u043c\u043d\u0435",
+      "samples": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "word": "\u0438\u0441\u043f\u0443\u0433\u0430\u043d\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043e\u0442\u043b\u043e\u0436\u0435\u043d\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0441\u043a\u0430\u0437\u0430\u0442\u044c",
+      "samples": 6,
+      "correct": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "word": "\u0433\u043b\u0443\u043f\u044b\u0439",
+      "samples": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u043e\u0442",
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0438\u0441\u043f\u043e\u0440\u0447\u0435\u043d\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0435\u0440\u0434\u0446\u0435",
+      "samples": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043c\u0438\u0433\u0440\u0430\u0446\u0438\u044f",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0442\u0430\u043c",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043a\u043b\u0435\u0442\u043a\u0430",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u043a\u043e\u0440\u043e",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0433\u043e\u043b\u043e\u0432\u0430",
+      "samples": 8,
+      "correct": 1,
+      "accuracy": 0.125
+    },
+    {
+      "word": "\u0433\u0440\u044f\u0437\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u0441\u0442\u044b\u0434\u043d\u043e",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0438\u043c\u044f",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0440\u0430\u0434\u043e\u0441\u0442\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0434\u0440\u0443\u0433\u043e\u0439",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043c\u0438\u0440",
+      "samples": 8,
+      "correct": 5,
+      "accuracy": 0.625
+    },
+    {
+      "word": "\u0440\u043e\u0433\u0430",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0437\u043c\u0435\u044f",
+      "samples": 8,
+      "correct": 5,
+      "accuracy": 0.625
+    },
+    {
+      "word": "\u0437\u0430\u043f\u0430\u0441\u043b\u0438\u0432\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u0430\u043b\u044c\u0447\u0438\u043a",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043f\u043e\u043f\u0443\u0433\u0430\u0439",
+      "samples": 6,
+      "correct": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "word": "\u043f\u043b\u0430\u0432\u043d\u0438\u043a",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u0441\u0435\u0433\u0434\u0430",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0437\u0430\u0432\u0438\u0441\u0442\u044c",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u0442\u043e\u0440\u043e\u0439",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0433\u043d\u0435\u0437\u0434\u043e",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0430\u0433\u0440\u0435\u0441\u0441\u0438\u044f",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u0441\u0442\u0440\u0435\u0442\u0438\u0442\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0436\u0438\u0437\u043d\u044c",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u041b\u043e\u043f\u0430\u0442\u0430",
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0430\u0431\u043b\u044e\u0434\u0430\u0442\u0435\u043b\u044c\u043d\u043e\u0441\u0442\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043b\u0443\u0447\u0448\u0435",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u0437\u0430\u043f\u0430\u0434",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u043e\u0437\u0434\u043d\u0438\u0439",
+      "samples": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u043d\u0430\u0441\u0435\u043b\u044f\u0442\u044c",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0430\u0441\u043b\u0430\u0436\u0434\u0430\u0439\u0441\u044f",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043a\u043e\u0437\u0430",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043d\u0438\u043a\u0442\u043e",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043e\u0436\u0438\u0434\u0430\u0442\u044c",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0433\u043e\u0440\u0434\u044b\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0438\u0437\u043c\u0435\u043d\u0438\u0442\u044c",
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0440\u0435\u0434\u043f\u043e\u0447\u0438\u0442\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0437\u0430\u0434\u0438",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043d\u0435\u0440\u0430\u0441\u043a\u0440\u0430\u0448\u0435\u043d\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043f\u0440\u0430\u0432\u0448\u0430",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0430\u043a\u0443\u043b\u0430",
+      "samples": 8,
+      "correct": 3,
+      "accuracy": 0.375
+    },
+    {
+      "word": "\u043f\u043e\u0437\u0432\u043e\u043b\u0438\u0442\u044c",
+      "samples": 2,
+      "correct": 2,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0440\u0430\u0437\u0443\u043c\u043d\u044b\u0439",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0432\u043e\u0441\u0435\u043c\u044c",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0431\u0435\u0437\u0440\u0430\u0437\u043b\u0438\u0447\u0438\u0435",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0437\u0443\u0431\u044b",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043b\u0435\u0432",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u043e\u0437\u0440\u0430\u0434\u043e\u0432\u0430\u0442\u044c\u0441\u044f",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043d\u0435\u0443\u0432\u0430\u0436\u0435\u043d\u0438\u0435",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u0430\u043c\u043e\u043e\u0441\u043e\u0437\u043d\u0430\u043d\u0438\u0435",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u043b\u0435\u0434\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u0435\u0437\u0443\u043c\u043d\u043e",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u043e\u0434\u043b\u0438\u043d\u043d\u044b\u0439",
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u044b\u043a",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u043e\u0440\u043e\u0433\u0430",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0448\u0435\u0441\u0442\u044c",
+      "samples": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0431\u043e\u044e\u0441\u044c",
+      "samples": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u043f\u0440\u043e\u0434\u0443\u043c\u0430\u043d\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u043e\u0437\u043c\u043e\u0436\u043d\u044b\u0439",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0434\u0432\u0435\u043d\u0430\u0434\u0446\u0430\u0442\u044b\u0439",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u0443\u0436\u0430\u0441\u043d\u044b\u0439",
+      "samples": 7,
+      "correct": 2,
+      "accuracy": 0.2857142857142857
+    },
+    {
+      "word": "\u0432\u043e\u0441\u044c\u043c\u043e\u0439",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0441\u043e\u0440\u043e\u043a",
+      "samples": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u0442\u0435\u0440\u043f\u0435\u043d\u0438\u0435",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0432\u0440\u0435\u0434",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043e\u0442\u043b\u043e\u0436\u0438\u0442\u044c",
+      "samples": 4,
+      "correct": 1,
+      "accuracy": 0.25
+    },
+    {
+      "word": "\u043a\u043e\u043f\u044b\u0442\u043e",
+      "samples": 7,
+      "correct": 5,
+      "accuracy": 0.7142857142857143
+    },
+    {
+      "word": "\u043e\u0442\u043a\u0443\u0441\u044b\u0432\u0430\u043d\u0438\u0435",
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0436\u0430\u0434\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0430\u0440\u043e\u0434",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u043e\u043c\u043e\u0433\u0430\u0442\u044c\u0441\u044f",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u043e\u0434\u043d\u044b\u0439",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u043e\u0442\u0438\u0432\u0430\u0446\u0438\u044f",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u0434\u0435\u0432\u044f\u0442\u044c\u0441\u043e\u0442",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u0440\u0443\u0436\u0435\u043b\u044e\u0431\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0446\u0435\u043b\u044b\u0439",
+      "samples": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u043e\u0436\u0438\u0432\u043b\u0435\u043d\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u043d\u0435\u043c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043b\u0435\u043d\u0438\u0432\u044b\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0437\u0430\u0441\u0442\u0435\u043d\u0447\u0438\u0432\u044b\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043a\u0443\u043f\u0438\u0442\u044c",
+      "samples": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u043d\u0430\u0447\u0430\u043b\u043e",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043c\u0438\u043b\u043b\u0438\u043e\u043d",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043f\u0440\u0435\u043d\u0435\u0431\u0440\u0435\u0436\u0435\u043d\u0438\u0435",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0434\u0432\u0430",
+      "samples": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u043f\u043e\u0441\u0442\u043e\u044f\u043d\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u0430\u0431\u043e\u0447\u043a\u0430",
+      "samples": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0441\u0442\u0440\u043e\u0433\u0438\u0439",
+      "samples": 4,
+      "correct": 4,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u043e\u0431\u0438\u0440\u0430\u0442\u044c",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0432\u0435\u0440\u043e\u044f\u0442\u043d\u043e",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u0432\u0440\u0430\u0436\u0434\u0435\u0431\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0430\u043d\u0438\u043c\u0430\u0442\u043e\u0440",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0434\u0435\u0432\u043e\u0447\u043a\u0430",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043a\u043e\u043c\u0430\u0440",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0444\u0438\u043e\u043b\u0435\u0442\u043e\u0432\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0430\u0447\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 1,
+      "accuracy": 0.2
+    },
+    {
+      "word": "\u043f\u0435\u0442\u0443\u0445",
+      "samples": 8,
+      "correct": 4,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u043c\u0438\u043d\u0443\u0442\u0430",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0442\u0435\u0431\u0435",
+      "samples": 7,
+      "correct": 1,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "word": "\u0432\u043e\u0440\u043e\u0442\u043d\u0438\u043a",
+      "samples": 8,
+      "correct": 8,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0441\u043b\u043e\u043d",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0441\u0442\u0440\u0430\u0434\u0430\u0442\u044c",
+      "samples": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u0432\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u0435\u0435",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043a\u043e\u0448\u043a\u0430",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043f\u0442\u0438\u0446\u0430",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043a\u0440\u0430\u0441\u043d\u043e\u0432\u0430\u0442\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u0438\u0441\u044c\u043c\u043e",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u0441\u043b\u044b\u0448\u0430\u0442\u044c",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0432\u043e\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043b\u0438\u0441\u0430",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0430\u043a\u043a\u0443\u0440\u0430\u0442\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u0435\u0432\u0438\u043d\u043e\u0432\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u0435\u0449\u044c",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043f\u0440\u043e\u0442\u0438\u0432",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043e\u0434\u0430\u0440\u0435\u043d\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 1,
+      "accuracy": 0.16666666666666666
+    },
+    {
+      "word": "\u0441\u0435\u043c\u044c",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043c\u043d\u043e\u0433\u043e",
+      "samples": 5,
+      "correct": 2,
+      "accuracy": 0.4
+    },
+    {
+      "word": "\u043d\u0435\u0443\u0434\u043e\u0431\u043d\u043e",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u043e\u0441\u0435\u043c\u044c\u0441\u043e\u0442",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0438\u0433\u0440\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043d\u0435",
+      "samples": 6,
+      "correct": 2,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "word": "\u043d\u043e\u0441\u043e\u0440\u043e\u0433",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043d\u0435\u043f\u0440\u0435\u043a\u043b\u043e\u043d\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0432\u043e\u0437\u0434\u0443\u0445",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043f\u043e\u043d\u044f\u0442\u044c",
+      "samples": 8,
+      "correct": 6,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u043e\u0434\u043d\u0430\u0436\u0434\u044b",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u0443\u0434\u0438\u0432\u043b\u0451\u043d",
+      "samples": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u0433\u043e\u0440\u044e\u044e\u0449\u0438\u0439",
+      "samples": 4,
+      "correct": 3,
+      "accuracy": 0.75
+    },
+    {
+      "word": "\u043f\u0430\u0443\u043a",
+      "samples": 7,
+      "correct": 6,
+      "accuracy": 0.8571428571428571
+    },
+    {
+      "word": "\u043e\u0431\u0435\u0437\u044c\u044f\u043d\u0430",
+      "samples": 7,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u0442\u0440\u0443\u0434\u043d\u044b\u0439",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0437\u043d\u0430\u0447\u0438\u0442",
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043f\u043e\u0441\u043b\u0443\u0448\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0433\u043e\u0440\u044c\u043a\u0438\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0436\u0430\u0436\u0434\u0430",
+      "samples": 7,
+      "correct": 2,
+      "accuracy": 0.2857142857142857
+    },
+    {
+      "word": "\u0432\u043e\u0441\u0445\u0438\u0449\u0435\u043d\u0438\u0435",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u043e\u043b\u0438\u0442",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u0435\u0441\u043f\u043e\u043a\u043e\u0439\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 3,
+      "accuracy": 0.5
+    },
+    {
+      "word": "\u0438\u0437\u043d\u043e\u0448\u0435\u043d\u043d\u044b\u0439",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0445\u0443\u0434\u0448\u0438\u0439",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u0437\u043b\u043e\u0431\u043d\u044b\u0439",
+      "samples": 6,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    {
+      "word": "\u043f\u0438\u043d\u0433\u0432\u0438\u043d",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043d\u043e\u044f\u0431\u0440\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u043d\u0438\u0447\u0435\u0433\u043e",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u0447\u0435\u0442\u044b\u0440\u043d\u0430\u0434\u0446\u0430\u0442\u044c",
+      "samples": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0438\u0441\u0442\u0435\u0440\u0438\u043a",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0438\u0441\u043a\u0440\u0435\u043d\u043d\u0438\u0439",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043e\u0431\u043b\u0435\u0433\u0447\u0435\u043d\u0438\u0435",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043e\u0442\u0432\u0435\u0442\u0438\u0442\u044c",
+      "samples": 7,
+      "correct": 3,
+      "accuracy": 0.42857142857142855
+    },
+    {
+      "word": "\u0434\u0435\u0432\u044f\u0442\u044b\u0439",
+      "samples": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714
+    },
+    {
+      "word": "\u043b\u044e\u0431\u043e\u0432\u044c",
+      "samples": 6,
+      "correct": 6,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u043e\u0441\u0442\u0430\u043d\u043e\u0432\u0438\u0442\u044c\u0441\u044f",
+      "samples": 3,
+      "correct": 3,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0431\u0435\u0441\u043f\u043e\u043a\u043e\u0439\u0441\u0442\u0432\u043e",
+      "samples": 5,
+      "correct": 3,
+      "accuracy": 0.6
+    },
+    {
+      "word": "\u0436\u0438\u0432\u043e\u0442\u043d\u043e\u0435",
+      "samples": 6,
+      "correct": 4,
+      "accuracy": 0.6666666666666666
+    },
+    {
+      "word": "\u0434\u043e\u0432\u043e\u043b\u044c\u043d\u043e",
+      "samples": 7,
+      "correct": 2,
+      "accuracy": 0.2857142857142857
+    },
+    {
+      "word": "\u0433\u043e\u0440\u0435\u0432\u0430\u0442\u044c",
+      "samples": 5,
+      "correct": 5,
+      "accuracy": 1.0
+    },
+    {
+      "word": "\u0442\u0432\u0435\u0440\u0434\u044b\u0439",
+      "samples": 6,
+      "correct": 5,
+      "accuracy": 0.8333333333333334
+    },
+    {
+      "word": "\u043e\u0441\u0442\u0430\u0432\u0438\u0442\u044c",
+      "samples": 5,
+      "correct": 4,
+      "accuracy": 0.8
+    },
+    {
+      "word": "\u044f",
+      "samples": 2,
+      "correct": 0,
+      "accuracy": 0.0
+    }
+  ]
+}

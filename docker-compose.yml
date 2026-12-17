@@ -1,0 +1,68 @@
+services:
+  postgres:
+    restart: unless-stopped
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: rsl
+      POSTGRES_USER: rsl
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+    volumes:
+      - postgres:/var/lib/postgresql
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U rsl"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  ml:
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: services/ml/Dockerfile
+    volumes:
+      - ./models:/app/models
+      - ./datasets:/app/datasets
+    expose: ["8000"]
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request,json; assert json.load(urllib.request.urlopen('http://127.0.0.1:8000/health'))['modelLoaded']"]
+      interval: 30s
+      timeout: 10s
+      start_period: 60s
+      retries: 5
+  speech:
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: services/ml/Dockerfile
+    command: [python, -m, uvicorn, 'speech:app', --host, 0.0.0.0, --port, '8001']
+    volumes:
+      - ./models:/app/models:ro
+    expose: ['8001']
+  api:
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    environment:
+      DATABASE_URL: postgresql://rsl:${POSTGRES_PASSWORD}@postgres:5432/rsl
+      ADMIN_TOKEN: ${ADMIN_TOKEN:?Set ADMIN_TOKEN}
+      API_HOST: 0.0.0.0
+      API_PORT: 3001
+      ML_URL: http://ml:8000
+      SPEECH_URL: http://speech:8001
+      PUBLIC_DEPLOYMENT: ${PUBLIC_DEPLOYMENT:-false}
+      SESSION_SECRET: ${SESSION_SECRET:-}
+      TRUST_PROXY: ${TRUST_PROXY:-0}
+      UPLOAD_DIR: /app/datasets/uploads
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-http://localhost:3001,http://127.0.0.1:3001}
+    ports: ["127.0.0.1:3001:3001"]
+    volumes:
+      - ./datasets:/app/datasets
+    depends_on:
+      postgres:
+        condition: service_healthy
+      ml:
+        condition: service_healthy
+      speech:
+        condition: service_started
+volumes:
+  postgres:

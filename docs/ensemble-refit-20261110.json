@@ -1,0 +1,32 @@
+{
+  "members": [
+    "slovo-510-pronoun-refit",
+    "slovo-510-wide-mixup-refit-20261110"
+  ],
+  "weights": [
+    0.25,
+    0.75
+  ],
+  "mirrorWeight": 0.25,
+  "selection": "validation words >=80%, then mean accuracy, then cross entropy; no test predictions accessed",
+  "validation": {
+    "weights": [
+      0.25,
+      0.0,
+      0.75,
+      0.0
+    ],
+    "mirrorWeight": 0.25,
+    "accuracy": 0.66187520418164,
+    "wordsAtLeast80": 241,
+    "loss": 1.6536058187484741
+  },
+  "test": {
+    "accuracy": 0.6660398646107559,
+    "wordsAtLeast80": 259,
+    "minimumWordAccuracy": 0.0,
+    "samples": 2659,
+    "classes": 510
+  },
+  "caveat": "Previously reused test; not new independent acceptance or live camera accuracy."
+}

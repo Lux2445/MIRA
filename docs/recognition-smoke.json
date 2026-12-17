@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "modelId": "slovo-509-body-refit",
+  "heldOutSample": "08cecd00-1e84-4316-a2f4-488ff22b805c",
+  "expected": "вода",
+  "offlinePrediction": {
+    "label": "вода",
+    "candidate": "вода",
+    "confidence": 0.9360131621360779,
+    "modelId": "slovo-509-body-refit",
+    "latencyMs": 11.287400000583148,
+    "status": "recognized"
+  },
+  "streamPredictionCount": 33,
+  "translations": [
+    {
+      "type": "translation",
+      "text": "вода",
+      "word": "вода"
+    }
+  ],
+  "unknownCount": 5
+}

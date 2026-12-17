@@ -1,0 +1,353 @@
+[
+  {
+    "expected": "Пока",
+    "frames": 15,
+    "trackingMs": 139.93999999997516,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "Пока",
+        "confidence": 0.614831805229187,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 36.19310000067344,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "Пока",
+        "confidence": 0.16892096400260925,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 39.35199999978067,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "слон",
+        "confidence": 0.1949337124824524,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 37.179099999775644,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "слон",
+        "confidence": 0.21570438146591187,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 43.01520000080927,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "Привет!",
+    "frames": 16,
+    "trackingMs": 134.71875,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.7623754143714905,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 31.804299999748764,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "Привет!",
+        "confidence": 0.7416808605194092,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 39.516299999377225,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "Привет!",
+        "confidence": 0.7463868856430054,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 41.609700000663,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.7651825547218323,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 47.13179999998829,
+        "status": "recognized"
+      },
+      {
+        "type": "prediction",
+        "label": "Привет!",
+        "candidate": "Привет!",
+        "confidence": 0.7930891513824463,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 51.878799999940384,
+        "status": "recognized"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "завтра",
+    "frames": 16,
+    "trackingMs": 132.0937500000582,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "завтра",
+        "confidence": 0.6603873372077942,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 33.98879999986093,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "завтра",
+        "confidence": 0.5471333861351013,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 35.791600000266044,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "завтра",
+        "confidence": 0.3639139235019684,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 37.63189999972383,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "год",
+        "confidence": 0.319692999124527,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 38.04949999994278,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "год",
+        "confidence": 0.3695167899131775,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 39.59539999959816,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "книга",
+    "frames": 20,
+    "trackingMs": 137.76499999989755,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.45467689633369446,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 31.04559999974299,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.48528945446014404,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 34.989300000233925,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.5309531092643738,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 38.4092000003875,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.5546256303787231,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 39.41529999974591,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.6263747215270996,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 42.69289999956527,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.6800049543380737,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 45.23559999961435,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "книга",
+        "confidence": 0.6883279085159302,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 49.54379999981029,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "хлеб",
+    "frames": 21,
+    "trackingMs": 128.00000000004434,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "хлеб",
+        "confidence": 0.3454739451408386,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 37.84429999996064,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "хлеб",
+        "confidence": 0.6280086636543274,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 40.209499999946274,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "хлеб",
+        "confidence": 0.7496895790100098,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 42.92799999984709,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "хлеб",
+        "confidence": 0.7490187287330627,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 49.073300000600284,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "хлеб",
+        "confidence": 0.7067387104034424,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 47.842999999375024,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "хлеб",
+        "confidence": 0.7109329700469971,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 55.17570000029082,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "хлеб",
+        "confidence": 0.5565130710601807,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 59.919799999988754,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "expected": "школа",
+    "frames": 16,
+    "trackingMs": 131.8062500000815,
+    "words": [],
+    "predictions": [
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "школа",
+        "confidence": 0.6197270750999451,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 44.33499999959167,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "школа",
+        "confidence": 0.5259107947349548,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 39.65330000028189,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "школа",
+        "confidence": 0.40158867835998535,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 43.543400000089605,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "школа",
+        "confidence": 0.3101677894592285,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 51.641299999573675,
+        "status": "unknown"
+      },
+      {
+        "type": "prediction",
+        "label": null,
+        "candidate": "магазин",
+        "confidence": 0.3024864196777344,
+        "modelId": "slovo-509-body-ensemble",
+        "latencyMs": 58.154699999249715,
+        "status": "unknown"
+      }
+    ],
+    "errors": []
+  }
+]

@@ -1,0 +1,36 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+model Sign {
+  id String @id @default(cuid())
+  label String @unique
+  description String @default("")
+  videoUrl String?
+  approved Boolean @default(false)
+  createdAt DateTime @default(now())
+}
+model TrainingSample {
+  id String @id @default(cuid())
+  label String
+  performerId String
+  filePath String
+  consent Boolean
+  status String @default("pending_review")
+  createdAt DateTime @default(now())
+}
+model History {
+  id String @id @default(cuid())
+  ownerId String @default("local")
+  text String
+  direction String
+  createdAt DateTime @default(now())
+  @@index([ownerId, createdAt])
+}
+model Setting {
+  id String @id @default("local")
+  value Json
+}
