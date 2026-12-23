@@ -58,7 +58,7 @@ type Gltf = {
   accessors: Accessor[];
   bufferViews: { byteOffset?: number; byteLength: number; byteStride?: number }[];
   materials: Material[];
-  textures: { source: number }[];
+  textures: { extensions: { EXT_texture_webp: { source: number } } }[];
   images: { bufferView: number; mimeType: string }[];
 };
 const vertex = `#version 300 es
@@ -89,10 +89,25 @@ color=vec4(pow(linear,vec3(1./2.2)),base.a); }`;
 
 // This small renderer supports the supplied, embedded GLB and its Mixamo skin.
 // It does not download scripts, textures or models from external services.
+let model: Promise<ArrayBuffer> | undefined;
+export function preloadHuman() {
+  return (model ??= fetch('/avatar/mira-v1.glb', { cache: 'force-cache' })
+    .then(async (response) => {
+      if (!response.ok) throw new Error('Не удалось загрузить 3D-модель.');
+      const bytes = await response.arrayBuffer();
+      const header = new DataView(bytes);
+      if (header.getUint32(0, true) !== 0x46546c67 || header.getUint32(8, true) !== bytes.byteLength)
+        throw new Error('Не удалось прочитать 3D-модель.');
+      return bytes;
+    })
+    .catch((error) => {
+      model = undefined;
+      throw error;
+    }));
+}
+
 export async function createHumanRenderer(canvas: HTMLCanvasElement, signal: AbortSignal) {
-  const response = await fetch('/avatar/human.glb', { signal });
-  if (!response.ok) throw new Error('Не удалось загрузить human.glb.');
-  const bytes = await response.arrayBuffer();
+  const bytes = await preloadHuman();
   signal.throwIfAborted();
   const header = new DataView(bytes);
   if (header.getUint32(0, true) !== 0x46546c67 || header.getUint32(4, true) !== 2)
@@ -153,7 +168,7 @@ export async function createHumanRenderer(canvas: HTMLCanvasElement, signal: Abo
       maps.push(tex);
       const index = material.pbrMetallicRoughness?.baseColorTexture?.index;
       if (index !== undefined) {
-        const image = data.images[data.textures[index].source],
+        const image = data.images[data.textures[index].extensions.EXT_texture_webp.source],
           view = data.bufferViews[image.bufferView];
         const bitmap = await createImageBitmap(
           new Blob([new Uint8Array(bytes, bin + (view.byteOffset || 0), view.byteLength)], {

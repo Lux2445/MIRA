@@ -4,6 +4,7 @@ Author: https://sketchfab.com/doctortex
 License: Creative Commons Attribution 4.0 International
 https://creativecommons.org/licenses/by/4.0/
 
-Original model supplied by the user as human.glb. Geometry and textures are unchanged.
+Original model supplied by the user as human.glb. The MIRA web version preserves
+geometry and skinning, removes unused maps and compresses base colors to WebP.
 MIRA applies custom runtime skeletal motion from Slovo landmark clips.
 Motion retargeting is experimental and is not a validated Russian Sign Language translation.

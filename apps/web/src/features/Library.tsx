@@ -12,6 +12,7 @@ import { api, listOf } from '../lib/api';
 import { wordQuality } from '../lib/word-quality';
 import { basicPhrases } from '../lib/phrases';
 import { SignAvatar } from '../components/SignAvatar';
+import { preloadHuman } from '../components/human-renderer';
 import type { AvatarTranslation } from '../../../../packages/shared/src/avatar';
 import s from './Pages.module.css';
 export function Heading({
@@ -50,6 +51,9 @@ export function TextToSign() {
   const [result, setResult] = useState<any>(null);
   const [avatar, setAvatar] = useState<AvatarTranslation | null>(null);
   const [mode, setMode] = useState('avatar');
+  useEffect(() => {
+    if (mode === 'avatar') void preloadHuman().catch(() => {});
+  }, [mode]);
   const [run, setRun] = useState(0);
   const [index, setIndex] = useState(0);
   const [speed, setSpeed] = useState(1);
