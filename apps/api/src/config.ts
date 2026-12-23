@@ -13,7 +13,7 @@ export const config = {
   speechUrl: process.env.SPEECH_URL || 'http://127.0.0.1:8001',
   publicDeployment: process.env.PUBLIC_DEPLOYMENT === 'true',
   sessionSecret: process.env.SESSION_SECRET || '',
-  trustProxy: process.env.TRUST_PROXY === '1' ? 1 : false as const,
+  trustProxy: process.env.TRUST_PROXY === '1' ? (_address: string, hop: number) => hop === 0 : false,
   adminToken: process.env.ADMIN_TOKEN || '',
   uploadDir: process.env.UPLOAD_DIR
     ? path.resolve(process.env.UPLOAD_DIR)
