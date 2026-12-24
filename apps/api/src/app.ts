@@ -112,7 +112,7 @@ export async function buildApp(logger = true) {
     return reply.header('Content-Length', info.size).send(createReadStream(file));
   });
   const webRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../web/dist');
-  if (await stat(path.join(webRoot, 'index.html')).catch(() => null)) {
+  if (process.env.API_ONLY !== 'true' && await stat(path.join(webRoot, 'index.html')).catch(() => null)) {
     await app.register(staticFiles, { root: webRoot });
     app.setNotFoundHandler((req, reply) => {
       if (

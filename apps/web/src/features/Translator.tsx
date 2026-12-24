@@ -62,9 +62,10 @@ export function Translator() {
     let stopped = false;
     let timeout: number;
     function connect() {
-      const ws = new WebSocket(
-        `${location.protocol === 'https:' ? 'wss:' : 'ws:'}//${location.host}/ws/recognition?vocabulary=${vocabulary}`,
-      );
+      const endpoint = new URL('/ws/recognition', import.meta.env.VITE_BACKEND_ORIGIN || location.origin);
+      endpoint.protocol = endpoint.protocol === 'https:' ? 'wss:' : 'ws:';
+      endpoint.searchParams.set('vocabulary', vocabulary);
+      const ws = new WebSocket(endpoint.href);
       socket.current = ws;
       ws.onopen = () => {
         setConnected(true);

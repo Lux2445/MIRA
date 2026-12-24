@@ -33,3 +33,15 @@ mobile/android/app/build/
 mobile/android/local.properties
 mobile/ios/Pods/
 human.glb
+.vercel/
+backups/
+*.pgdump
+*.dump
+*.sql.gz
+*.sql.zst
+*.db
+*.db-*
+*.sqlite*
+*.backup
+*.sql
+!**/prisma/migrations/**/*.sql
