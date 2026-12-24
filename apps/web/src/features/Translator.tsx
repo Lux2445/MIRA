@@ -61,8 +61,14 @@ export function Translator() {
     if (!enabled) return;
     let stopped = false;
     let timeout: number;
-    function connect() {
+    async function connect() {
       const endpoint = new URL('/ws/recognition', import.meta.env.VITE_BACKEND_ORIGIN || location.origin);
+      // The Vercel session cookie stays on the frontend origin.
+      if (endpoint.origin !== location.origin) {
+        const settings = await api('/settings', { signal: AbortSignal.timeout(5000) }).catch(() => null);
+        if (stopped) return;
+        if (settings?.confidenceThreshold) endpoint.searchParams.set('threshold', String(settings.confidenceThreshold));
+      }
       endpoint.protocol = endpoint.protocol === 'https:' ? 'wss:' : 'ws:';
       endpoint.searchParams.set('vocabulary', vocabulary);
       const ws = new WebSocket(endpoint.href);

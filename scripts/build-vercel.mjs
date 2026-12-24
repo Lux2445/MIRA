@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { cp, mkdir, writeFile } from 'node:fs/promises';
+import { mkdir, writeFile, rm } from 'node:fs/promises';
 
 const origin = process.env.VITE_BACKEND_ORIGIN;
 if (!origin || new URL(origin).origin !== origin || !origin.startsWith('https://'))
@@ -9,6 +9,7 @@ execFileSync(process.execPath, ['node_modules/typescript/bin/tsc', '-b', 'apps/w
 const out = '.vercel/output';
 await mkdir(out, {recursive:true});
 execFileSync(process.execPath, ['../../node_modules/vite/bin/vite.js', 'build', '--outDir', '../../.vercel/output/static', '--emptyOutDir'], {cwd:'apps/web', stdio:'inherit'});
+await rm(out + '/static/avatar/human.glb', {force: true});
 // HTTP stays same-origin for secure cookies. Recognition connects directly to AWS over WSS.
 await writeFile(out + '/config.json', JSON.stringify({
   version: 3,

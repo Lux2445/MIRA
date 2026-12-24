@@ -1,6 +1,9 @@
 # Run from the repository: docker compose -f docker-compose.yml -f deploy/compose.public.yml up -d --build
 services:
   api:
+    build:
+      args:
+        API_ONLY: ${API_ONLY:-false}
     environment:
       NODE_ENV: production
       PUBLIC_DEPLOYMENT: 'true'

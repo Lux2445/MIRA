@@ -39,8 +39,10 @@ export async function recognitionRoutes(app: FastifyInstance) {
       lastFrame = 0,
       generation = 0;
     const stabilizer = new Stabilizer();
-    let threshold = 0.75;
-    void database.setting
+    const requested = Number((request.query as { threshold?: string }).threshold);
+    const explicit = requested >= 0.5 && requested <= 0.99;
+    let threshold = explicit ? requested : 0.75;
+    if (!explicit) void database.setting
       .findUnique({ where: { id: request.ownerId } })
       .then((setting) => {
         const value = setting?.value as { confidenceThreshold?: number } | null;
